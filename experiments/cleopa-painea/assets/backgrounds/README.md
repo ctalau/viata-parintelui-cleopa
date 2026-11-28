@@ -7,6 +7,14 @@ Cadrul 2, „Ograda în zori”, este referința pentru decorurile ilustrate ale
 - Păstrează aspectul 2D de carte ilustrată. În prim-plan, folosește contururi brune și tușe vizibile în fibra lemnului, în șindrila acoperișului, pe pământ și în frunziș. În depărtare, simplifică formele și domolește contrastul pentru a lăsa lumina și dealurile să dea adâncime cadrului.
 - Desenează personajele cu siluete clare, contururi brune mai fine, pete de culoare curate și umbre discrete. În cadrul 2, accentele luminoase de pe penele cocoșului și spinarea purcelușului urmează lumina răsăritului. Umbra scurtă de la sol leagă purcelușul și troaca de pământ. Detaliul mai bogat al decorului lasă ochii, ciocul și râtul ușor de citit în mișcare.
 
+## Saturația: regula seriei
+
+Decorurile au culori saturate, ca să fie atrăgătoare pentru copii: cer albastru limpede, verde crud și luminos, flori roz și albe, lumină aurie. Pământul, lemnul și paiele rămân calde fără să devină portocalii, iar zidurile albe și cerul palid de lângă soare rămân neutre.
+
+- `npm run check:decor` măsoară saturația medie HSV a fiecărei picturi și cere cel puțin **0,68**. Ilustrația de referință a cadrului 2 și pânza albă a mesei sunt scutite.
+- `python3 tools/decor_saturation.py --fix <pictură>` aduce o pictură la 0,72 cu o vibranță pe nuanțe: verdele, albastrul și florile cresc mult, ocrul puțin, iar pixelii aproape neutri deloc. După corecție, reconstruiește decorurile (`blender/sets/build_sets.py`).
+- O pictură spălăcită, care nu ajunge la prag fără halouri sau ziduri colorate, se repictează. Cere în prompt explicit culori „highly saturated, vivid” și dă ca referință decorurile deja corectate.
+
 ## Paleta cadrului 2
 
 Mostrele provin din cadrul 291 al cronologiei Blender, în jurul secundei 12,1 din episod. Folosește-le ca repere de lumină și contrast și adaptează nuanțele la ora zilei și la interiorul sau exteriorul scenei. [Vezi cadrul în atelier](https://viata-parintelui-cleopa-seven.vercel.app/#cadru-2).
@@ -83,3 +91,16 @@ mkdir -p /cale/restul-episodului
 blender -b scenes/painea_care_poate_sa_astepte.blend -o /cale/restul-episodului/frame_ -F PNG -s 421 -e 3369 -j 2 -a
 python3 scripts/replace_opening.py /cale/film-anterior.mp4 /cale/restul-episodului/ --remainder
 ```
+
+## Decorurile scenelor 3–7
+
+Patru decoruri noi continuă episodul după rugăciune. Au fost pictate cu instrumentul de generare de imagini (OpenRouter), cu `ograda-in-zori.png`, `sat-in-zori.png` și `bucatarie-in-zori.png` ca referințe de stil, și redimensionate la pânza ograzii (1672 × 941 px). Nu conțin personaje sau text; personajele, banca din clasă, recuzita și fumul din coș sunt asset-uri separate (`blender/sets/build_sets.py`).
+
+| Decor (`assets/sets/`) | Pictura | Ce arată |
+| --- | --- | --- |
+| `drum-scoala` | [drum-spre-scoala.png](drum-spre-scoala.png) | drumul de țară dintre garduri de nuiele, cu fântâna lui Ionuț în dreapta |
+| `scoala` | [scoala-clasa.png](scoala-clasa.png) | clasa din sat: tabla, icoana, soba și abacul; banca din față e recuzită (`banca`) |
+| `casa-ionut` | [casa-lui-ionut.png](casa-lui-ionut.png) | căsuța strâmbă cu acoperiș petecit, coșul fără fum și căruța cu lemne |
+| `ograda-seara` | [ograda-la-apus.png](ograda-la-apus.png) | aceeași ogradă din cadrul 2, la apus, fără animale |
+
+Toate au lățimea 12,4, ca ograda. În prim-plan, tălpile copiilor stau în jur de y = −2,6…−3,3; la căsuța lui Ionuț, personajele din prim-plan au mărimea 0,8–0,86, iar cei care ies pe ușă cresc de la 0,62 la 1 în timp ce vin spre cameră.

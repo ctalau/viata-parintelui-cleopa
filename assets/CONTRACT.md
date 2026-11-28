@@ -15,7 +15,7 @@ le încarcă, le clonează, le pune pe ancore, le animă și le randează.
 
 ## Personaje — `assets/characters/<id>.glb` + `<id>.json`
 
-Construite de `blender/characters/build_characters.py` (Costică, Mama, Mihai, Tata).
+Construite de `blender/characters/build_characters.py` (Costică, Mama, Mihai, Tata și oamenii din sat: Ionuț, colegul, mama lui Ionuț).
 
 * **Oase** (nume fixe, folosite de motor, gesturi și verificări):
   `root pelvis spine chest neck head`, `shoulder.R/L upper_arm.R/L forearm.R/L hand.R/L`,

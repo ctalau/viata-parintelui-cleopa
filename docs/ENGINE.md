@@ -15,7 +15,7 @@ audio. Același cod randează playerul web, cadrele de verificare și MP4-ul.
 | `sleeve.js` | mâneca dintr-o bucată, cu umărul racordat la bust, cotul rotunjit și curbura manșetei proiectată după înclinarea antebrațului |
 | `gestures.js` | biblioteca de gesturi reutilizabile (relative la umăr și la lungimea brațului) |
 | `lipsync.js` | gura după anvelopa vocii și textul replicii (ca `voice()` din Blender) |
-| `overlays.js` | titluri, bule, sigla (atașate camerei, deci și în MP4) |
+| `overlays.js` | titluri, bule, cortina (`fade`) și sigla (atașate camerei, deci și în MP4) |
 | `tracks.js` | interpolări pure (curbă monotonă de gradul cinci, pas, liniar) |
 | `checks.js` | verificările pe scena reală |
 
@@ -63,7 +63,10 @@ Gesturile care pornesc din repaus preiau poziția ținută de braț la sfârșit
 | `reach` | întinde mâna (spre pâine) |
 | `wave` | salut |
 | `holdBook`, `tableRest` | ține cartea la piept; palmele pe masă |
-| `cross` | semnul crucii (AGENTS.md): frunte, piept, umărul drept, umărul stâng; trei degete împreunate |
+| `eat` | duce la gură (anafora, o bucată de pâine ținută în mână) |
+| `pointOut` | arată în depărtare, cu brațul întins în lateral |
+| `cheer` | bucuria: ambele brațe sus |
+| `cross` | semnul crucii (AGENTS.md): frunte (sus, sub păr), piept, umărul drept, umărul stâng, fiecare atingere ținută 8 cadre; trei degete împreunate (102 cadre) |
 | `pray` | mâinile împreunate la piept, capul plecat |
 | `nod`, `bow`, `shakeHead`, `laugh` | capul (și fața, la râs) |
 
