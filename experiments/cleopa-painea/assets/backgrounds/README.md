@@ -83,3 +83,16 @@ mkdir -p /cale/restul-episodului
 blender -b scenes/painea_care_poate_sa_astepte.blend -o /cale/restul-episodului/frame_ -F PNG -s 421 -e 3369 -j 2 -a
 python3 scripts/replace_opening.py /cale/film-anterior.mp4 /cale/restul-episodului/ --remainder
 ```
+
+## Decorurile scenelor 3–7
+
+Patru decoruri noi continuă episodul după rugăciune. Au fost pictate cu instrumentul de generare de imagini (OpenRouter), cu `ograda-in-zori.png`, `sat-in-zori.png` și `bucatarie-in-zori.png` ca referințe de stil, și redimensionate la pânza ograzii (1672 × 941 px). Nu conțin personaje sau text; personajele, banca din clasă, recuzita și fumul din coș sunt asset-uri separate (`blender/sets/build_sets.py`).
+
+| Decor (`assets/sets/`) | Pictura | Ce arată |
+| --- | --- | --- |
+| `drum-scoala` | [drum-spre-scoala.png](drum-spre-scoala.png) | drumul de țară dintre garduri de nuiele, cu fântâna lui Ionuț în dreapta |
+| `scoala` | [scoala-clasa.png](scoala-clasa.png) | clasa din sat: tabla, icoana, soba și abacul; banca din față e recuzită (`banca`) |
+| `casa-ionut` | [casa-lui-ionut.png](casa-lui-ionut.png) | căsuța strâmbă cu acoperiș petecit, coșul fără fum și căruța cu lemne |
+| `ograda-seara` | [ograda-la-apus.png](ograda-la-apus.png) | aceeași ogradă din cadrul 2, la apus, fără animale |
+
+Toate au lățimea 12,4, ca ograda. În prim-plan, tălpile copiilor stau în jur de y = −2,6…−3,3; la căsuța lui Ionuț, personajele din prim-plan au mărimea 0,8–0,86, iar cei care ies pe ușă cresc de la 0,62 la 1 în timp ce vin spre cameră.

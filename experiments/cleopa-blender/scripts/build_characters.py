@@ -41,12 +41,32 @@ DESIGNS = {
                    eyes='81512f', vest='78433b', vest_light='ac6552', vest_dark='4f3030',
                    scarf=True, head_w=.80, head_h=.865, head_y=2.45, shoulder_x=.65,
                    shoulder_y=1.59, body=.56, upper=.87, lower=.98, hand=.345, leg=1.64, look=-1),
+    # Personajele din satul episodului 1, după aceleași proporții.
+    'ionut': dict(label='Ionuț', hair='3e2a22', hair_light='5f4232', hair_dark='2a1c18', eyes='6b4a32',
+                  vest='7a6f62', vest_light='998d7c', vest_dark='544b42', shirt='e6dcc6', shade='bfb197',
+                  skin='f0ae80', blush='dd8a6c', patches=True,
+                  head_w=.75, head_h=.78, shoulder_x=.52, shoulder_y=1.24, head_y=1.97, body=.48,
+                  upper=.71, lower=.82, hand=.31, leg=1.24, look=1),
+    'coleg': dict(label='Colegul de bancă', hair='b8612b', hair_light='e08d45', hair_dark='7d3d1f',
+                  vest='3f5f7a', vest_light='5f86a6', vest_dark='2c4257', eyes='5a7a3a', freckles=True,
+                  head_w=.78, head_h=.79, shoulder_x=.54, shoulder_y=1.27, head_y=2.00, body=.51,
+                  upper=.72, lower=.83, hand=.31, leg=1.25, look=-1),
+    'mama_ionut': dict(label='Mama lui Ionuț', hair='4a3a33', hair_light='6c584d', hair_dark='33282a',
+                       eyes='6d5440', vest='6e6763', vest_light='8f8781', vest_dark='4a4442',
+                       shirt='e9e0cc', shade='c4b79c', skin='eeae86', skin_shadow='d98f6a', blush='d78a72',
+                       scarf=True, scarf_color='c9c2b2', plain=True,
+                       head_w=.78, head_h=.86, head_y=2.42, shoulder_x=.60, shoulder_y=1.57, body=.50,
+                       upper=.86, lower=.97, hand=.34, leg=1.63, look=1),
     'priest': dict(label='Preotul satului', hair='aca19d', hair_light='d6c6b7',
                    hair_dark='7b6c6c', eyes='705249', vest='38313a', vest_light='514452',
                    vest_dark='28242e', shirt='493d4a', shade='332a36', beard=True,
                    head_w=.83, head_h=.865, head_y=2.52, shoulder_x=.80, shoulder_y=1.66,
                    body=.73, upper=.94, lower=1.08, hand=.385, leg=1.72, look=-1),
 }
+
+
+def _hair(name):
+    return HAIR.get(name) or HAIR[{'ionut': 'brother_01', 'coleg': 'brother_02', 'mama_ionut': 'mother'}[name]]
 
 
 def profile(name):
@@ -95,7 +115,7 @@ def legs(p, rig, coll):
                 p['vest_dark'], INK, .033)
         for x in (-.65, -.29, .40, .76):
             a.line([(x,.11),(x*1.27,-.89)], p['vest'], .024)
-        if p.get('scarf'):
+        if p.get('scarf') and not p.get('plain'):
             for y in (-.67,-.77,-.86):
                 a.line(f'M -1.17 {y} Q 0 {y-.13} 1.17 {y}', RED, .030)
                 for k in range(-10, 11):
@@ -154,6 +174,11 @@ def outfit(p, rig, coll):
                 a.line([(s*.56,1.03),(s*.60,.07)], p['vest_dark'], .046)
                 for j in range(5):
                     a.diamond(s*(.592-j*.006), .18+j*.151, .060,.053,RED)
+    if p.get('patches'):
+        # Hăinuța petecită a lui Ionuț: petice cusute pe vestă și pe cămașă.
+        for x, y, w, h, col in ((-.60, .30, .17, .20, 'a08a62'), (.50, .62, .15, .15, 'b9a27a'), (.12, .10, .13, .12, 'cdbf9f')):
+            a.shape(f'M {x-w} {y-h} L {x+w} {y-h*.8} L {x+w*.9} {y+h} L {x-w*1.05} {y+h*.9} Z', col, INK, .025)
+            a.line(f'M {x-w*.8} {y-h*.6} L {x-w*.6} {y-h*.9} M {x+w*.6} {y+h*.7} L {x+w*.8} {y+h*.4}', '5b4a3c', .016)
     attach(a, rig, 'chest')
     a = Art('Neck', coll, (.047*p['look'], p['head_y']-.51), (.95,1), z=.26)
     a.shape('M -.29 .18 Q -.25 -.05 -.28 -.24 Q -.06 -.41 .28 -.23 L .24 .30 Z', p['skin_shadow'], INK, .032)
@@ -222,6 +247,8 @@ HAIR = {
     'father': 'M -.96 -.21 Q -1.12 .04 -1.00 .34 L -1.11 .23 Q -1.10 .55 -.84 .72 L -.98 .68 Q -.81 .89 -.48 .88 Q -.13 1.15 .23 1.02 Q .48 1.06 .65 .89 Q .94 .87 .99 .59 Q 1.05 .43 .96 .20 Q .91 .49 .66 .60 Q .54 .85 .33 .76 Q .20 .64 .04 .62 L .11 .76 Q -.20 .52 -.54 .51 Q -.76 .44 -.76 .05 L -.83 -.28 Z',
     'brother_01': 'M -.96 -.23 Q -1.11 -.02 -.99 .22 L -1.10 .15 Q -1.14 .42 -.90 .61 L -1.06 .55 Q -.89 .82 -.61 .84 Q -.48 1.07 -.21 1.02 Q -.25 .93 -.33 .90 Q .13 1.04 .57 1.04 L .39 .92 Q .73 .94 .90 .72 Q 1.08 .57 .99 .29 Q .87 .47 .63 .52 Q .61 .69 .45 .74 Q .29 .53 .06 .53 L .13 .67 Q -.17 .45 -.49 .40 Q -.77 .29 -.77 -.19 L -.85 -.33 Z',
     'brother_02': 'M -.95 -.25 Q -1.08 -.04 -.96 .23 L -1.08 .13 Q -1.08 .47 -.85 .65 L -.93 .59 Q -.78 .85 -.54 .83 Q -.13 1.13 .43 1.05 Q .39 .98 .29 .94 Q .65 .99 .86 .78 Q 1.02 .69 .99 .46 L .89 .58 Q 1.04 .38 .91 .19 Q .86 .40 .64 .47 Q .61 .68 .43 .71 Q .26 .46 .08 .46 Q .17 .55 .17 .69 Q -.14 .47 -.55 .46 Q -.71 .37 -.78 .12 L -.79 -.29 Z',
+    'ionut': None,
+    'coleg': None,
     'mother': 'M -.94 -.39 Q -1.09 .05 -.90 .46 Q -.65 1.03 -.12 .98 Q .43 1.05 .79 .66 Q .99 .39 .92 .11 Q .82 .43 .53 .52 Q .29 .63 .08 .83 Q -.15 .52 -.51 .27 Q -.74 .13 -.75 -.29 Q -.76 -.49 -.94 -.39 Z',
 }
 
@@ -352,7 +379,7 @@ def portrait(p, rig, coll):
         a.line('M -.870 .570 Q -.150 .744 .708 .578', '75606b', .026)
         a.shape('M -.883 .51 Q -.97 .393 -.978 .238 L -.845 .116 Q -.812 .348 -.711 .494 Z',p['hair_light'],p['hair_dark'],.023)
     else:
-        a.shape(HAIR[p['id']], p['hair'],p['hair_dark'],.039)
+        a.shape(_hair(p['id']), p['hair'],p['hair_dark'],.039)
         if p['id']=='cleopa':
             a.shape('M -1.024 .298 Q -.85 .659 -.553 .774 Q -.162 .987 .043 .967 Q -.104 .886 -.088 .828 Q .254 .922 .526 .899 Q .828 .853 .969 .645 Q .721 .788 .507 .713 Q .714 .660 .776 .534 Q .639 .626 .456 .568 Q .521 .686 .512 .741 Q .301 .569 .102 .509 Q .247 .677 .233 .766 Q .019 .661 -.223 .524 Q -.19 .603 -.170 .695 Q -.494 .529 -.636 .280 Q -.673 .498 -.604 .600 Q -.822 .456 -1.024 .298 Z',
                     p['hair_light'])
@@ -363,9 +390,9 @@ def portrait(p, rig, coll):
             a.line('M -.711 .716 Q -.529 .815 -.347 .843', p['hair_light'], .028)
         else:
             a.shape('M -1.033 .254 Q -1.105 .691 -.668 .941 Q -.25 1.18 .207 1.062 Q .718 .944 .872 .606 Q .51 .894 .096 .882 Q -.412 .941 -.768 .510 Q -.953 .275 -.912 -.065 L -.989 -.058 Q -1.04 .062 -1.033 .254 Z',
-                    'fff0cc', INK,.035)
-            a.line('M -.974 .194 Q -.991 .719 -.506 .946 Q -.085 1.131 .390 .956', 'd4926b', .029)
-            for index in range(11):
+                    p.get('scarf_color', 'fff0cc'), INK,.035)
+            a.line('M -.974 .194 Q -.991 .719 -.506 .946 Q -.085 1.131 .390 .956', 'd4926b' if not p.get('plain') else '9c9282', .029)
+            for index in (range(11) if not p.get('plain') else ()):
                 t=.13+index*.117
                 x=-.145-.865*cos(t)
                 y=.20+.827*sin(t)

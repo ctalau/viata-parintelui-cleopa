@@ -57,7 +57,7 @@ def build_timing(spec, lengths):
             cues.append({"speaker":speaker,"text":text,"file":file,"start":next_frame,"end":next_frame+length})
             next_frame += length
             if index != len(beat["lines"]):
-                next_frame += frames(.38 if beat["page"] in (2, 8, 10) else .24)
+                next_frame += frames(beat.get("gap", .38 if beat["page"] in (2, 8, 10) else .24))
         next_frame += frames(beat["tail"])
         timed = dict(page=beat["page"],id=beat["id"],start=start,end=next_frame,cues=cues)
         if "title" in beat:
@@ -66,7 +66,7 @@ def build_timing(spec, lengths):
     return timeline
 
 
-def add_effects(beats):
+def add_effects(beats, spec):
     effects = [
         ("cocos", beats[1]["start"] + 4, .66),
         ("burta", beats[2]["start"] + 1, .59),
@@ -74,9 +74,15 @@ def add_effects(beats):
     ]
     by_id = {beat["id"]: beat for beat in beats}
     effects.append(("burta", by_id["amin"]["start"] + 5, .59))
+    # Efectele scenelor noi: [tip, replica (0 = începutul momentului), decalaj în cadre, durată].
+    for beat in spec["beats"]:
+        timed = by_id[beat["id"]]
+        for kind, cue, offset, duration in beat.get("sfx", []):
+            anchor = timed["start"] if cue == 0 else timed["cues"][cue-1]["end"]
+            effects.append((kind, anchor + offset, duration))
     result = []
     for kind, start, duration in effects:
-        file = kind + ".wav"
+        file = kind + ("" if duration in (.59, .48, .66) else f"-{round(duration*100)}") + ".wav"
         cue_wave(AUDIO / file,duration,kind)
         result.append(dict(file=file,start=start,end=start+frames(duration)))
     return result
@@ -132,7 +138,7 @@ def main():
     manifest = json.loads((AUDIO/"manifest.json").read_text())
     beats = build_timing(spec,manifest["durations"])
     cues = [cue for beat in beats for cue in beat["cues"]]
-    effects = add_effects(beats)
+    effects = add_effects(beats, spec)
     end = beats[-1]["end"]
     assert end % 2 == 1
     (ROOT/"timeline.json").write_text(json.dumps({

@@ -33,8 +33,8 @@ nu e nevoie de Blender și nici de un script per episod.
 | `sets` | decorurile folosite (`assets/sets/<asset>.glb`); ancorele sunt în `<asset>.json` |
 | `shots` | planurile: `at` (cadrul de început), `set`, `center` și `width` (camera ortografică, lățimea vizibilă), `glide` ([dx, dy, dlățime] pe durata planului) |
 | `cast` | actorii (vezi mai jos) |
-| `props` | recuzita și ambientul: `asset`, `pos` sau `keys` ([cadru, [x, y, z]]), `scale`, `visible` [de la, până la), `parts` (chei pe părțile animate: `turn`, `position`, `scale`, `hidden`), `ambient` (`steam` care urmează un obiect, `drift`, `flicker`), `part` (o parte a decorului) |
-| `overlays` | `title` (placheta de început, `pop`: scara în timp) și `bubble` (`text`, `keys` [cadru, x, y, scară]), în unitățile planului |
+| `props` | recuzita și ambientul: `asset`, `pos` sau `keys` ([cadru, [x, y, z]]), `scale`, `visible` [de la, până la), `parts` (chei pe părțile animate: `turn`, `position`, `scale`, `hidden`), `ambient` (`steam` care urmează un obiect, `drift`, `flicker`, `smoke`: fir de fum care crește din `from`), `part` (o parte a decorului) |
+| `overlays` | `title` (placheta, `pop`: scara în timp), `bubble` (`text`, `keys` [cadru, x, y, scară]), în unitățile planului, și `fade` (cortina pe tot cadrul, fără `shot`: `keys` [cadru, opacitate], `color`) |
 
 ## Un actor
 
@@ -43,7 +43,7 @@ nu e nevoie de Blender și nici de un script per episod.
 | `scene`, `character`, `pos`, `size`, `look`, `interior` | decorul, personajul (`assets/characters/<id>`), poziția (tălpile/șoldul și adâncimea), mărimea, direcția privirii (1 dreapta, −1 stânga), paleta de interior |
 | `visible` | [de la, până la) cadre |
 | `accessories`, `accessories_at` | variante permanente (`beard`, `cap`) și pe intervale (`["scarf", 2593, 2616]`) |
-| `props` | recuzită ținută: `[{ "prop": "carte", "bone": "chest", "at": [x, y], "z": 0.47 }]` |
+| `props` | recuzită ținută: `[{ "prop": "carte", "bone": "chest", "at": [x, y], "z": 0.47, "visible"?: [de la, până la) }]`; `bone` poate fi și `hand.R` / `hand.L` |
 | `do` | gesturi din bibliotecă: `{ "gesture", "side", "at", "hold", "palm"? }` (vezi `docs/ENGINE.md`) |
 | `arms` | poze-cheie ale brațului: `{ "side", "keys": [[cadru, [x, y], [dx, dy], z?, cot?]], "palm"?, "palmKeys"?, "limit"? }` (încheietura și direcția degetelor, în spațiul rigului). Opțional, `z` fixează adâncimea încheieturii și `cot` este un vector 3D din umăr care orientează planul îndoirii. `palmKeys` interpolează normala palmei între perechi `[cadru, [nx, ny, nz]]` |
 | `arms[].strokes` | Forma scurtă `[primaPoză, ultimaPoză]` folosește întregul interval pentru deplasare. Forma `[primaPoză, ultimaPoză, plecare, sosire]` leagă pozele într-o singură mișcare. Încheietura urmează arcul proiectat cu viteza maximă la 40% din timpul de deplasare. Capetele traseului se țin până la plecare și după sosire. |

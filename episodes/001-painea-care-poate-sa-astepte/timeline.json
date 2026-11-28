@@ -1,6 +1,6 @@
 {
   "fps": 24,
-  "end": 3370,
+  "end": 10730,
   "beats": [
     {
       "page": 1,
@@ -207,6 +207,7 @@
     {
       "page": 11,
       "id": "farfuria",
+      "title": "Dar Grăsuțu a început-o…",
       "start": 2091,
       "end": 2201,
       "cues": [
@@ -224,12 +225,12 @@
           "start": 2169,
           "end": 2193
         }
-      ],
-      "title": "Dar Grăsuțu a început-o…"
+      ]
     },
     {
       "page": 12,
       "id": "grasutu",
+      "title": "Grăsuțu e fericit",
       "start": 2201,
       "end": 2323,
       "cues": [
@@ -240,12 +241,12 @@
           "start": 2207,
           "end": 2313
         }
-      ],
-      "title": "Grăsuțu e fericit"
+      ]
     },
     {
       "page": 13,
       "id": "porcul-si-omul",
+      "title": "Porcul și omul",
       "start": 2323,
       "end": 2605,
       "cues": [
@@ -256,12 +257,12 @@
           "start": 2335,
           "end": 2581
         }
-      ],
-      "title": "Porcul și omul"
+      ]
     },
     {
       "page": 14,
       "id": "un-ceas",
+      "title": "Un ceas întreg?!",
       "start": 2605,
       "end": 2759,
       "cues": [
@@ -286,12 +287,12 @@
           "start": 2703,
           "end": 2751
         }
-      ],
-      "title": "Un ceas întreg?!"
+      ]
     },
     {
       "page": 15,
       "id": "amin",
+      "title": "Și burta zice Amin",
       "start": 2759,
       "end": 2879,
       "cues": [
@@ -302,12 +303,12 @@
           "start": 2783,
           "end": 2849
         }
-      ],
-      "title": "Și burta zice Amin"
+      ]
     },
     {
       "page": 16,
       "id": "la-icoane",
+      "title": "La icoane",
       "start": 2879,
       "end": 3371,
       "cues": [
@@ -325,8 +326,665 @@
           "start": 3223,
           "end": 3327
         }
-      ],
-      "title": "La icoane"
+      ]
+    },
+    {
+      "page": 17,
+      "id": "drum",
+      "title": "Drumul spre școală",
+      "start": 3371,
+      "end": 3595,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Apoi Costică și Mihai porniră spre școală, pe drumul dintre garduri.",
+          "file": "17-01.wav",
+          "start": 3383,
+          "end": 3501
+        },
+        {
+          "speaker": "costica",
+          "text": "Mihai, tu nu ești flămând?",
+          "file": "17-02.wav",
+          "start": 3507,
+          "end": 3559
+        },
+        {
+          "speaker": "mihai",
+          "text": "Ba sunt.",
+          "file": "17-03.wav",
+          "start": 3565,
+          "end": 3587
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "id": "plangi",
+      "title": "De ce nu te plângi?",
+      "start": 3595,
+      "end": 3805,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Și de ce nu te plângi?",
+          "file": "18-01.wav",
+          "start": 3601,
+          "end": 3637
+        },
+        {
+          "speaker": "mihai",
+          "text": "Pentru că dacă mă plâng, tot flămând rămân. Doar că și supărat.",
+          "file": "18-02.wav",
+          "start": 3643,
+          "end": 3743
+        },
+        {
+          "speaker": "costica",
+          "text": "Hm. Asta are sens.",
+          "file": "18-03.wav",
+          "start": 3749,
+          "end": 3795
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "id": "psaltire",
+      "title": "Psaltirea lui Mihai",
+      "start": 3805,
+      "end": 4023,
+      "cues": [
+        {
+          "speaker": "mihai",
+          "text": "Și știi ce mai fac eu? Acasă nu mănânc până nu citesc din Psaltire.",
+          "file": "19-01.wav",
+          "start": 3811,
+          "end": 3897
+        },
+        {
+          "speaker": "costica",
+          "text": "Toată Psaltirea?!",
+          "file": "19-02.wav",
+          "start": 3903,
+          "end": 3947
+        },
+        {
+          "speaker": "mihai",
+          "text": "Cât mi-am pus în gând pentru ziua aceea.",
+          "file": "19-03.wav",
+          "start": 3953,
+          "end": 4013
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "id": "sfant-mic",
+      "title": "Un sfânt mic",
+      "start": 4023,
+      "end": 4263,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Mihai, tu ești un fel de… sfânt mic.",
+          "file": "20-01.wav",
+          "start": 4029,
+          "end": 4107
+        },
+        {
+          "speaker": "mihai",
+          "text": "Nu. Sunt doar un frate mai mare care a învățat că burta ascultă dacă îi vorbești frumos.",
+          "file": "20-02.wav",
+          "start": 4113,
+          "end": 4253
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "id": "te-rog",
+      "title": "Te rog frumos, burtică",
+      "start": 4263,
+      "end": 4451,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Auzi, burtică? Te rog frumos să aștepți până la amiază.",
+          "file": "21-01.wav",
+          "start": 4269,
+          "end": 4367
+        },
+        {
+          "speaker": "costica",
+          "text": "A zis da. Cred.",
+          "file": "21-02.wav",
+          "start": 4373,
+          "end": 4435
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "id": "fantana",
+      "title": "Ionuț la fântână",
+      "start": 4451,
+      "end": 4689,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Lângă fântână stătea Ionuț, un băiat din capătul satului, cu opincile rupte.",
+          "file": "22-01.wav",
+          "start": 4461,
+          "end": 4601
+        },
+        {
+          "speaker": "costica",
+          "text": "Bună dimineața, Ionuț! Nu vii la școală?",
+          "file": "22-02.wav",
+          "start": 4607,
+          "end": 4681
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "id": "nimic",
+      "title": "Nici foc, nici pâine",
+      "start": 4689,
+      "end": 4945,
+      "cues": [
+        {
+          "speaker": "ionut",
+          "text": "Nu pot. Trebuie să caut lemne pentru mama. N-avem nici foc, nici… nimic.",
+          "file": "23-01.wav",
+          "start": 4695,
+          "end": 4897
+        },
+        {
+          "speaker": "costica",
+          "text": "Nici pâine?",
+          "file": "23-02.wav",
+          "start": 4903,
+          "end": 4933
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "id": "spunem",
+      "title": "Spunem la tata",
+      "start": 4945,
+      "end": 5167,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Ionuț dădu din cap că nu. Costică se uită la Mihai. Mihai se uită la Costică.",
+          "file": "24-01.wav",
+          "start": 4953,
+          "end": 5103
+        },
+        {
+          "speaker": "mihai",
+          "text": "Spunem la tata când ajungem acasă.",
+          "file": "24-02.wav",
+          "start": 5115,
+          "end": 5157
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "id": "gandul",
+      "title": "Gândul la Ionuț",
+      "start": 5167,
+      "end": 5449,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Costică plecă mai departe, dar gândul la Ionuț a mers cu el tot drumul. Și, ciudat lucru, burtica lui parcă ghiorăia mai încet.",
+          "file": "25-01.wav",
+          "start": 5175,
+          "end": 5437
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "id": "scoala",
+      "title": "La școală",
+      "start": 5449,
+      "end": 5761,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "La școală, în pauză, un coleg scoase din traistă o bucată de mămăligă cu brânză.",
+          "file": "26-01.wav",
+          "start": 5459,
+          "end": 5609
+        },
+        {
+          "speaker": "coleg",
+          "text": "Costică, tu n-ai adus nimic de mâncare?",
+          "file": "26-02.wav",
+          "start": 5615,
+          "end": 5687
+        },
+        {
+          "speaker": "costica",
+          "text": "Nu. La noi se mănâncă la amiază.",
+          "file": "26-03.wav",
+          "start": 5693,
+          "end": 5753
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "id": "n-am-murit",
+      "title": "N-am murit!",
+      "start": 5761,
+      "end": 5931,
+      "cues": [
+        {
+          "speaker": "coleg",
+          "text": "Pfff! Eu n-aș rezista.",
+          "file": "27-01.wav",
+          "start": 5767,
+          "end": 5809
+        },
+        {
+          "speaker": "costica",
+          "text": "Și eu credeam că nu rezist. Dar uite că n-am murit. Chiar n-am murit!",
+          "file": "27-02.wav",
+          "start": 5815,
+          "end": 5919
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "id": "asculta",
+      "title": "Burtica ascultă",
+      "start": 5931,
+      "end": 6243,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Tata avusese dreptate: n-a murit nimeni. Iar Costică descoperise ceva nou: că poate să-i spună burticii „așteaptă”, și burtica ascultă.",
+          "file": "28-01.wav",
+          "start": 5939,
+          "end": 6231
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "id": "amiaza",
+      "title": "Acasă, la amiază",
+      "start": 6243,
+      "end": 6507,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Uite-l! A mâncat de dimineață și acum doarme. Eu am învățat să scriu litera B.",
+          "file": "29-01.wav",
+          "start": 6253,
+          "end": 6415
+        },
+        {
+          "speaker": "mihai",
+          "text": "Deci tu ai câștigat.",
+          "file": "29-02.wav",
+          "start": 6421,
+          "end": 6457
+        },
+        {
+          "speaker": "costica",
+          "text": "Clar am câștigat!",
+          "file": "29-03.wav",
+          "start": 6463,
+          "end": 6497
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "id": "anafora",
+      "title": "Întâi anafora",
+      "start": 6507,
+      "end": 6845,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "În casă, mama pusese masa: ciorbă aburindă, pâine și brânză. În mijloc, pe un șervețel alb, stătea anafora.",
+          "file": "30-01.wav",
+          "start": 6517,
+          "end": 6773
+        },
+        {
+          "speaker": "tata",
+          "text": "Întâi anafora, copii. Cu evlavie.",
+          "file": "30-02.wav",
+          "start": 6779,
+          "end": 6835
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "id": "alt-gust",
+      "title": "Alt gust",
+      "start": 6845,
+      "end": 7213,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Tată… de ce anafora e mai bună decât toată pâinea de dimineață?",
+          "file": "31-01.wav",
+          "start": 6951,
+          "end": 7079
+        },
+        {
+          "speaker": "tata",
+          "text": "Pentru că ai așteptat-o, băiete. Ce aștepți cu răbdare are alt gust.",
+          "file": "31-02.wav",
+          "start": 7085,
+          "end": 7197
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "id": "ionut-acasa",
+      "title": "Costică își amintește",
+      "start": 7213,
+      "end": 7443,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Tată, azi l-am văzut pe Ionuț la fântână. Zice că n-au nici foc, nici pâine.",
+          "file": "32-01.wav",
+          "start": 7225,
+          "end": 7367
+        },
+        {
+          "speaker": "tata",
+          "text": "Și tu ce zici că ar trebui să facem?",
+          "file": "32-02.wav",
+          "start": 7373,
+          "end": 7427
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "id": "painea-mea",
+      "title": "Pâinea mea",
+      "start": 7443,
+      "end": 7581,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Eu zic… să-i duc pâinea mea.",
+          "file": "33-01.wav",
+          "start": 7467,
+          "end": 7541
+        },
+        {
+          "speaker": "mihai",
+          "text": "Și pe a mea.",
+          "file": "33-02.wav",
+          "start": 7547,
+          "end": 7569
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "id": "traista-plina",
+      "title": "Traista plină",
+      "start": 7581,
+      "end": 7861,
+      "cues": [
+        {
+          "speaker": "tata",
+          "text": "Mamă, pune într-o traistă o pâine întreagă, brânză și un ulcior de lapte. Și să încarce Vasile căruța cu lemne.",
+          "file": "34-01.wav",
+          "start": 7593,
+          "end": 7799
+        },
+        {
+          "speaker": "mama",
+          "text": "Știam eu că așa o să zici.",
+          "file": "34-02.wav",
+          "start": 7805,
+          "end": 7851
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "id": "darul",
+      "title": "Voi să-i duceți darul",
+      "start": 7861,
+      "end": 8021,
+      "cues": [
+        {
+          "speaker": "tata",
+          "text": "Mâncați acum, copii. Pe urmă mergeți cu mine. Voi i-ați văzut nevoia, voi să-i duceți darul.",
+          "file": "35-01.wav",
+          "start": 7869,
+          "end": 8009
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "id": "casa-ionut",
+      "title": "La casa lui Ionuț",
+      "start": 8021,
+      "end": 8315,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "După masă, căruța cu lemne se opri la căsuța strâmbă a lui Ionuț.",
+          "file": "36-01.wav",
+          "start": 8051,
+          "end": 8175
+        },
+        {
+          "speaker": "costica",
+          "text": "Ionuț! Ionuț! Am adus pâine! Și lapte! Și lemne de-un munte!",
+          "file": "36-02.wav",
+          "start": 8181,
+          "end": 8307
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "id": "pentru-noi",
+      "title": "Pentru noi?",
+      "start": 8315,
+      "end": 8613,
+      "cues": [
+        {
+          "speaker": "ionut",
+          "text": "Pentru noi?",
+          "file": "37-01.wav",
+          "start": 8323,
+          "end": 8347
+        },
+        {
+          "speaker": "costica",
+          "text": "Pentru voi! Dar să știi o regulă de la tata: întâi vă rugați, apoi mâncați!",
+          "file": "37-02.wav",
+          "start": 8353,
+          "end": 8487
+        },
+        {
+          "speaker": "tata",
+          "text": "Ei, lasă, Costică. Azi pot să mănânce și înainte. Întâi să se încălzească.",
+          "file": "37-03.wav",
+          "start": 8493,
+          "end": 8603
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "id": "rasplata",
+      "title": "Ei au văzut",
+      "start": 8613,
+      "end": 8875,
+      "cues": [
+        {
+          "speaker": "mama_ionut",
+          "text": "Bade Alexandre, Dumnezeu să vă răsplătească…",
+          "file": "38-01.wav",
+          "start": 8621,
+          "end": 8731
+        },
+        {
+          "speaker": "tata",
+          "text": "Nu mie, femeie. Băieților ăstora. Ei au văzut, eu doar am cărat.",
+          "file": "38-02.wav",
+          "start": 8737,
+          "end": 8863
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "id": "impartita",
+      "title": "Pâine împărțită",
+      "start": 8875,
+      "end": 9169,
+      "cues": [
+        {
+          "speaker": "ionut",
+          "text": "Mănâncă și tu cu mine.",
+          "file": "39-01.wav",
+          "start": 8907,
+          "end": 8943
+        },
+        {
+          "speaker": "costica",
+          "text": "Tată, e voie?",
+          "file": "39-02.wav",
+          "start": 8949,
+          "end": 8987
+        },
+        {
+          "speaker": "tata",
+          "text": "E amiază, băiete. Și e pâine împărțită. Asta-i cea mai binecuvântată pâine din lume.",
+          "file": "39-03.wav",
+          "start": 8993,
+          "end": 9153
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "id": "fum",
+      "title": "Fir de fum",
+      "start": 9169,
+      "end": 9391,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Cei doi băieți mâncară împreună, pe prag. Iar din coșul căsuței începu să iasă un fir subțire de fum.",
+          "file": "40-01.wav",
+          "start": 9179,
+          "end": 9371
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "id": "seara",
+      "title": "Seara, în ogradă",
+      "start": 9391,
+      "end": 9775,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Seara, Costică stătea lângă gardul ogrăzii, iar Grăsuțu veni să-l împingă cu râtul.",
+          "file": "41-01.wav",
+          "start": 9407,
+          "end": 9541
+        },
+        {
+          "speaker": "costica",
+          "text": "Știi, Grăsuțule, azi am fost mai flămând ca tine. Dar m-am săturat de două ori: o dată de pâine și o dată de bucurie.",
+          "file": "41-02.wav",
+          "start": 9547,
+          "end": 9765
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "id": "marul",
+      "title": "Mărul lui Grăsuțu",
+      "start": 9775,
+      "end": 10049,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Nu, bucuria nu se mănâncă din troacă. Trebuie să dai ceva ca s-o primești.",
+          "file": "42-01.wav",
+          "start": 9787,
+          "end": 9925
+        },
+        {
+          "speaker": "costica",
+          "text": "Bravo! Ai înțeles!",
+          "file": "42-02.wav",
+          "start": 9983,
+          "end": 10033
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "id": "final",
+      "title": "Altă poveste",
+      "start": 10049,
+      "end": 10615,
+      "cues": [
+        {
+          "speaker": "povestitor",
+          "text": "Și așa a învățat micuțul Costică că pâinea poate să aștepte. Rugăciunea însă nu așteaptă. Și nici omul care n-are ce mânca.",
+          "file": "43-01.wav",
+          "start": 10059,
+          "end": 10309
+        },
+        {
+          "speaker": "povestitor",
+          "text": "Iar băiețelul acesta avea să ajungă într-o zi un mare părinte, la care oamenii veneau din toată țara. Dar asta… e altă poveste.",
+          "file": "43-02.wav",
+          "start": 10315,
+          "end": 10591
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "id": "cina",
+      "title": "E voie la cină?",
+      "start": 10615,
+      "end": 10731,
+      "cues": [
+        {
+          "speaker": "costica",
+          "text": "Mamă! E voie la cină?",
+          "file": "44-01.wav",
+          "start": 10647,
+          "end": 10697
+        }
+      ]
     }
   ],
   "effects": [
@@ -349,6 +1007,36 @@
       "file": "burta.wav",
       "start": 2764,
       "end": 2780
+    },
+    {
+      "file": "burta-45.wav",
+      "start": 4371,
+      "end": 4383
+    },
+    {
+      "file": "burta-30.wav",
+      "start": 5397,
+      "end": 5405
+    },
+    {
+      "file": "grohait.wav",
+      "start": 9397,
+      "end": 9409
+    },
+    {
+      "file": "grohait.wav",
+      "start": 9931,
+      "end": 9943
+    },
+    {
+      "file": "grohait-40.wav",
+      "start": 9951,
+      "end": 9961
+    },
+    {
+      "file": "burta.wav",
+      "start": 10621,
+      "end": 10637
     }
   ]
 }

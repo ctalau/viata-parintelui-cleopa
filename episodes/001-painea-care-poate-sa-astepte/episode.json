@@ -3,11 +3,11 @@
  "title": "Micuțul Cleopa",
  "subtitle": "Pâinea care poate să aștepte",
  "displayTitle": "Pâinea care poate să aștepte",
- "summary": "Pentru Costică, într-o dimineață de sat, nimic nu miroase mai bine decât pâinea scoasă din cuptor. Dar la masă, familia mai are ceva de făcut.",
+ "summary": "Pentru Costică, într-o dimineață de sat, nimic nu miroase mai bine decât pâinea scoasă din cuptor. Dar pâinea poate să aștepte: întâi rugăciunea, apoi Ionuț, băiatul care n-are nici foc, nici pâine.",
  "series": "Viața Părintelui Cleopa · Micuțul Cleopa",
  "fps": 24,
  "drawingStep": 1,
- "frames": 3370,
+ "frames": 10730,
  "format": [
   1280,
   720
@@ -35,6 +35,18 @@
   },
   "bucatarie": {
    "asset": "bucatarie"
+  },
+  "drum-scoala": {
+   "asset": "drum-scoala"
+  },
+  "scoala": {
+   "asset": "scoala"
+  },
+  "casa-ionut": {
+   "asset": "casa-ionut"
+  },
+  "ograda-seara": {
+   "asset": "ograda-seara"
   }
  },
  "shots": [
@@ -291,6 +303,726 @@
     0.21,
     0.06,
     -0.24
+   ]
+  },
+  {
+   "name": "Spre școală",
+   "at": 3371,
+   "set": "drum-scoala",
+   "center": [
+    -1.4,
+    -0.25
+   ],
+   "width": 9.6,
+   "glide": [
+    0.9,
+    0.05,
+    -0.4
+   ]
+  },
+  {
+   "name": "Ești flămând?",
+   "at": 3505,
+   "set": "drum-scoala",
+   "center": [
+    -1.875,
+    0.59
+   ],
+   "width": 6.8,
+   "glide": [
+    0.06,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Mihai",
+   "at": 3637,
+   "set": "drum-scoala",
+   "center": [
+    -2.45,
+    0.956
+   ],
+   "width": 5.4,
+   "glide": [
+    0.03,
+    0.01,
+    -0.08
+   ]
+  },
+  {
+   "name": "Hm. Asta are sens.",
+   "at": 3745,
+   "set": "drum-scoala",
+   "center": [
+    -1.3,
+    0.492
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "Psaltirea",
+   "at": 3805,
+   "set": "drum-scoala",
+   "center": [
+    -1.875,
+    0.59
+   ],
+   "width": 6.8,
+   "glide": [
+    0.05,
+    0.0,
+    -0.12
+   ]
+  },
+  {
+   "name": "Cât mi-am pus în gând",
+   "at": 3949,
+   "set": "drum-scoala",
+   "center": [
+    -2.45,
+    0.956
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "Un sfânt mic",
+   "at": 4025,
+   "set": "drum-scoala",
+   "center": [
+    -1.4,
+    0.492
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Burta ascultă",
+   "at": 4109,
+   "set": "drum-scoala",
+   "center": [
+    -1.875,
+    0.59
+   ],
+   "width": 6.8,
+   "glide": [
+    0.05,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Te rog frumos, burtică",
+   "at": 4263,
+   "set": "drum-scoala",
+   "center": [
+    -1.0,
+    0.142
+   ],
+   "width": 5.4,
+   "glide": [
+    0.0,
+    -0.05,
+    -0.1
+   ]
+  },
+  {
+   "name": "Ionuț la fântână",
+   "at": 4451,
+   "set": "drum-scoala",
+   "center": [
+    0.8,
+    -0.2
+   ],
+   "width": 10.8,
+   "glide": [
+    0.15,
+    0.0,
+    -0.3
+   ]
+  },
+  {
+   "name": "Bună dimineața, Ionuț!",
+   "at": 4603,
+   "set": "drum-scoala",
+   "center": [
+    1.85,
+    0.377
+   ],
+   "width": 7.4,
+   "glide": [
+    0.06,
+    0.0,
+    -0.15
+   ]
+  },
+  {
+   "name": "Nici foc, nici…",
+   "at": 4691,
+   "set": "drum-scoala",
+   "center": [
+    2.25,
+    0.644
+   ],
+   "width": 5.4,
+   "glide": [
+    -0.02,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Nici pâine?",
+   "at": 4900,
+   "set": "drum-scoala",
+   "center": [
+    1.85,
+    0.434
+   ],
+   "width": 6.8,
+   "glide": [
+    0.05,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Spunem la tata",
+   "at": 5085,
+   "set": "drum-scoala",
+   "center": [
+    0.4,
+    0.59
+   ],
+   "width": 6.8,
+   "glide": [
+    0.03,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Gândul la Ionuț",
+   "at": 5167,
+   "set": "drum-scoala",
+   "center": [
+    0.5,
+    -0.1
+   ],
+   "width": 11.0,
+   "glide": [
+    0.0,
+    0.05,
+    0.4
+   ]
+  },
+  {
+   "name": "La școală",
+   "at": 5449,
+   "set": "scoala",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "width": 12.4,
+   "glide": [
+    0.0,
+    -0.2,
+    -2.2
+   ]
+  },
+  {
+   "name": "Tu n-ai adus nimic?",
+   "at": 5611,
+   "set": "scoala",
+   "center": [
+    -0.1,
+    0.154
+   ],
+   "width": 6.8,
+   "glide": [
+    0.03,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Eu n-aș rezista",
+   "at": 5763,
+   "set": "scoala",
+   "center": [
+    -1.05,
+    0.319
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "N-am murit!",
+   "at": 5811,
+   "set": "scoala",
+   "center": [
+    0.85,
+    0.057
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Burtica ascultă",
+   "at": 5931,
+   "set": "scoala",
+   "center": [
+    -0.1,
+    0.02
+   ],
+   "width": 8.2,
+   "glide": [
+    0.1,
+    0.0,
+    -0.6
+   ]
+  },
+  {
+   "name": "Grăsuțu doarme",
+   "at": 6243,
+   "set": "ograda",
+   "center": [
+    0.2,
+    -0.281
+   ],
+   "width": 11.4,
+   "glide": [
+    0.06,
+    0.0,
+    -0.3
+   ]
+  },
+  {
+   "name": "Eu am învățat litera B",
+   "at": 6337,
+   "set": "ograda",
+   "center": [
+    2.8,
+    0.619
+   ],
+   "width": 6.8,
+   "glide": [
+    0.04,
+    0.0,
+    -0.12
+   ]
+  },
+  {
+   "name": "Masa de amiază",
+   "at": 6507,
+   "set": "bucatarie",
+   "center": [
+    -0.3,
+    -0.35
+   ],
+   "width": 12.6,
+   "glide": [
+    0.1,
+    0.0,
+    -0.4
+   ]
+  },
+  {
+   "name": "Întâi anafora",
+   "at": 6773,
+   "set": "bucatarie",
+   "center": [
+    -3.14,
+    0.24
+   ],
+   "width": 6.8,
+   "glide": [
+    0.04,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Cu evlavie",
+   "at": 6845,
+   "set": "bucatarie",
+   "center": [
+    -0.3,
+    -0.45
+   ],
+   "width": 11.6,
+   "glide": [
+    0.05,
+    0.0,
+    -0.2
+   ]
+  },
+  {
+   "name": "Anafora lui Costică",
+   "at": 6901,
+   "set": "bucatarie",
+   "center": [
+    2.93,
+    -0.837
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "De ce e mai bună?",
+   "at": 6947,
+   "set": "bucatarie",
+   "center": [
+    2.83,
+    -0.837
+   ],
+   "width": 5.4,
+   "glide": [
+    0.01,
+    0.0,
+    -0.04
+   ]
+  },
+  {
+   "name": "Alt gust",
+   "at": 7081,
+   "set": "bucatarie",
+   "center": [
+    -3.14,
+    0.374
+   ],
+   "width": 5.4,
+   "glide": [
+    0.03,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Costică își amintește",
+   "at": 7221,
+   "set": "bucatarie",
+   "center": [
+    2.83,
+    -0.837
+   ],
+   "width": 5.4,
+   "glide": [
+    0.01,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "Ce ar trebui să facem?",
+   "at": 7369,
+   "set": "bucatarie",
+   "center": [
+    -3.14,
+    0.374
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "Pâinea mea",
+   "at": 7443,
+   "set": "bucatarie",
+   "center": [
+    2.115,
+    -1.252
+   ],
+   "width": 6.8,
+   "glide": [
+    0.04,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "O traistă plină",
+   "at": 7587,
+   "set": "bucatarie",
+   "center": [
+    -2.44,
+    -0.112
+   ],
+   "width": 7.6,
+   "glide": [
+    0.05,
+    0.0,
+    -0.15
+   ]
+  },
+  {
+   "name": "Voi să-i duceți darul",
+   "at": 7861,
+   "set": "bucatarie",
+   "center": [
+    -0.3,
+    -0.45
+   ],
+   "width": 11.0,
+   "glide": [
+    0.05,
+    0.0,
+    -0.3
+   ]
+  },
+  {
+   "name": "Căsuța lui Ionuț",
+   "at": 8021,
+   "set": "casa-ionut",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "width": 12.4,
+   "glide": [
+    0.0,
+    0.0,
+    -0.4
+   ]
+  },
+  {
+   "name": "Pentru noi?",
+   "at": 8313,
+   "set": "casa-ionut",
+   "center": [
+    -1.15,
+    -0.898
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "O regulă de la tata",
+   "at": 8349,
+   "set": "casa-ionut",
+   "center": [
+    -0.775,
+    -1.113
+   ],
+   "width": 6.8,
+   "glide": [
+    0.03,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Întâi să se încălzească",
+   "at": 8489,
+   "set": "casa-ionut",
+   "center": [
+    0.975,
+    -0.416
+   ],
+   "width": 6.8,
+   "glide": [
+    0.03,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Dumnezeu să vă răsplătească",
+   "at": 8615,
+   "set": "casa-ionut",
+   "center": [
+    -2.1,
+    -0.216
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.06
+   ]
+  },
+  {
+   "name": "Ei au văzut",
+   "at": 8733,
+   "set": "casa-ionut",
+   "center": [
+    0.975,
+    -0.635
+   ],
+   "width": 7.0,
+   "glide": [
+    0.03,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Mănâncă și tu cu mine",
+   "at": 8875,
+   "set": "casa-ionut",
+   "center": [
+    -0.775,
+    -0.979
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Cea mai binecuvântată pâine",
+   "at": 8989,
+   "set": "casa-ionut",
+   "center": [
+    1.75,
+    0.095
+   ],
+   "width": 5.4,
+   "glide": [
+    0.02,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Fir de fum",
+   "at": 9169,
+   "set": "casa-ionut",
+   "center": [
+    -1.2,
+    -0.4
+   ],
+   "width": 7.6,
+   "glide": [
+    0.0,
+    1.075,
+    2.4
+   ]
+  },
+  {
+   "name": "Seara, la gard",
+   "at": 9391,
+   "set": "ograda-seara",
+   "center": [
+    -0.2,
+    0.0
+   ],
+   "width": 12.0,
+   "glide": [
+    0.2,
+    -0.1,
+    -0.8
+   ]
+  },
+  {
+   "name": "Sătul de două ori",
+   "at": 9541,
+   "set": "ograda-seara",
+   "center": [
+    -0.1,
+    0.308
+   ],
+   "width": 6.8,
+   "glide": [
+    0.05,
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "name": "Trebuie să dai ceva",
+   "at": 9781,
+   "set": "ograda-seara",
+   "center": [
+    -0.3,
+    0.22
+   ],
+   "width": 7.2,
+   "glide": [
+    0.04,
+    0.0,
+    -0.08
+   ]
+  },
+  {
+   "name": "Mărul lui Grăsuțu",
+   "at": 9927,
+   "set": "ograda-seara",
+   "center": [
+    -1.4,
+    -1.3
+   ],
+   "width": 7.6,
+   "glide": [
+    0.4,
+    0.0,
+    -0.3
+   ]
+  },
+  {
+   "name": "Bravo! Ai înțeles!",
+   "at": 9979,
+   "set": "ograda-seara",
+   "center": [
+    -0.2,
+    -0.3
+   ],
+   "width": 8.4,
+   "glide": [
+    0.05,
+    0.0,
+    -0.2
+   ]
+  },
+  {
+   "name": "Altă poveste",
+   "at": 10049,
+   "set": "ograda-seara",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "width": 10.0,
+   "glide": [
+    0.0,
+    0.0,
+    2.4
    ]
   }
  ],
@@ -4342,6 +5074,1983 @@
      "R",
      "touch"
     ]
+   ]
+  },
+  "costica-drum": {
+   "scene": "drum-scoala",
+   "character": "costica",
+   "label": "Costică · drum",
+   "pos": [
+    -1.0,
+    -1.22,
+    0.6
+   ],
+   "size": 1.12,
+   "look": 1,
+   "interior": false,
+   "visible": [
+    3371,
+    5449
+   ],
+   "accessories": [
+    "cap"
+   ],
+   "shadow": "c79a62",
+   "stand": [
+    3371
+   ],
+   "breathe": [
+    [
+     3371,
+     5448,
+     0.2857142857142857
+    ]
+   ],
+   "move": [
+    [
+     3371,
+     -4.0,
+     0.0
+    ],
+    [
+     3371,
+     -4.0,
+     0.0
+    ],
+    [
+     3495,
+     0.0,
+     0.0
+    ],
+    [
+     4457,
+     0.0,
+     0.0
+    ],
+    [
+     4571,
+     2.15,
+     0.0
+    ],
+    [
+     5193,
+     2.15,
+     0.0
+    ],
+    [
+     5448,
+     9.35,
+     0.0
+    ],
+    [
+     5448,
+     9.35,
+     0.0
+    ]
+   ],
+   "steps": [
+    [
+     3371,
+     3495,
+     7.29,
+     0.34
+    ],
+    [
+     4457,
+     4571,
+     6.71,
+     0.34
+    ],
+    [
+     5193,
+     5448,
+     15.94,
+     0.34
+    ]
+   ],
+   "say": [
+    "17-02.wav",
+    "18-01.wav",
+    "18-03.wav",
+    "19-02.wav",
+    "20-01.wav",
+    "21-01.wav",
+    "21-02.wav",
+    "22-02.wav",
+    "23-02.wav"
+   ],
+   "flip": [
+    [
+     3371,
+     1
+    ],
+    [
+     4993,
+     -1
+    ],
+    [
+     5177,
+     1
+    ],
+    [
+     5287,
+     -1
+    ],
+    [
+     5357,
+     1
+    ]
+   ],
+   "do": [
+    {
+     "gesture": "hungry",
+     "side": "R",
+     "at": 3503,
+     "hold": 26
+    },
+    {
+     "gesture": "think",
+     "side": "L",
+     "at": 3747,
+     "hold": 34
+    },
+    {
+     "gesture": "surprised",
+     "side": "R",
+     "at": 3900,
+     "hold": 26
+    },
+    {
+     "gesture": "offer",
+     "side": "L",
+     "at": 4049,
+     "hold": 26
+    },
+    {
+     "gesture": "hungry",
+     "side": "R",
+     "at": 4265,
+     "hold": 114
+    },
+    {
+     "gesture": "raise",
+     "side": "L",
+     "at": 4373,
+     "hold": 24
+    },
+    {
+     "gesture": "wave",
+     "side": "R",
+     "at": 4609,
+     "hold": 6
+    }
+   ],
+   "head": [
+    [
+     3371,
+     0,
+     0.04
+    ],
+    [
+     3507,
+     0.02,
+     0.1
+    ],
+    [
+     3565,
+     0.0,
+     0.06
+    ],
+    [
+     3749,
+     0.03,
+     0.14
+    ],
+    [
+     3795,
+     0.01,
+     0.06
+    ],
+    [
+     4113,
+     0.0,
+     0.08
+    ],
+    [
+     4253,
+     0.04,
+     0.12
+    ],
+    [
+     4269,
+     0.12,
+     0.05
+    ],
+    [
+     4367,
+     0.1,
+     0.03
+    ],
+    [
+     4373,
+     0.0,
+     0.1
+    ],
+    [
+     4445,
+     0.0,
+     0.06
+    ],
+    [
+     4903,
+     0.06,
+     0.0
+    ],
+    [
+     5287,
+     0.05,
+     -0.05
+    ],
+    [
+     5357,
+     0.0,
+     0.04
+    ]
+   ],
+   "blinks": [
+    3957,
+    4299,
+    4438
+   ]
+  },
+  "mihai-drum": {
+   "scene": "drum-scoala",
+   "character": "mihai",
+   "label": "Mihai · drum",
+   "pos": [
+    -2.75,
+    -0.882,
+    0.3
+   ],
+   "size": 1.08,
+   "look": 1,
+   "interior": false,
+   "visible": [
+    3371,
+    5449
+   ],
+   "shadow": "c79a62",
+   "props": [
+    {
+     "prop": "carte",
+     "bone": "chest",
+     "at": [
+      0.52,
+      0.78
+     ],
+     "z": 0.47
+    }
+   ],
+   "arms": [
+    {
+     "side": "L",
+     "keys": [
+      [
+       3371,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ],
+      [
+       5448,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ]
+     ],
+     "seated": true
+    }
+   ],
+   "hands": [
+    [
+     3371,
+     "L",
+     "grip"
+    ]
+   ],
+   "stand": [
+    3371
+   ],
+   "breathe": [
+    [
+     3371,
+     5448,
+     0.8571428571428571
+    ]
+   ],
+   "move": [
+    [
+     3371,
+     -4.0,
+     0.0
+    ],
+    [
+     3377,
+     -4.0,
+     0.0
+    ],
+    [
+     3501,
+     0.0,
+     0.0
+    ],
+    [
+     4451,
+     0.0,
+     0.0
+    ],
+    [
+     4577,
+     2.4,
+     0.0
+    ],
+    [
+     5177,
+     2.4,
+     0.0
+    ],
+    [
+     5448,
+     10.4,
+     0.0
+    ],
+    [
+     5448,
+     10.4,
+     0.0
+    ]
+   ],
+   "steps": [
+    [
+     3377,
+     3501,
+     7.29,
+     0.34
+    ],
+    [
+     4451,
+     4577,
+     7.41,
+     0.34
+    ],
+    [
+     5177,
+     5448,
+     15.94,
+     0.34
+    ]
+   ],
+   "say": [
+    "17-03.wav",
+    "18-02.wav",
+    "19-01.wav",
+    "19-03.wav",
+    "20-02.wav",
+    "24-02.wav"
+   ],
+   "head": [
+    [
+     3371,
+     0,
+     0.0
+    ],
+    [
+     3565,
+     0.03,
+     -0.06
+    ],
+    [
+     3637,
+     0.0,
+     -0.02
+    ],
+    [
+     5023,
+     0.02,
+     0.05
+    ],
+    [
+     5115,
+     0.06,
+     0.02
+    ]
+   ],
+   "do": [
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 3565
+    },
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 3651,
+     "hold": 60
+    },
+    {
+     "gesture": "raise",
+     "side": "R",
+     "at": 3831,
+     "hold": 40
+    },
+    {
+     "gesture": "pointUp",
+     "side": "R",
+     "at": 3957,
+     "hold": 16
+    },
+    {
+     "gesture": "laugh",
+     "side": "R",
+     "at": 4113,
+     "hold": 26
+    },
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 4153,
+     "hold": 70
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 5149
+    }
+   ]
+  },
+  "ionut-drum": {
+   "scene": "drum-scoala",
+   "character": "ionut",
+   "label": "Ionuț · fântână",
+   "pos": [
+    2.55,
+    -0.81,
+    -0.2
+   ],
+   "size": 1.0,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    4451,
+    5449
+   ],
+   "shadow": "c79a62",
+   "stand": [
+    4451
+   ],
+   "breathe": [
+    [
+     4451,
+     5448,
+     0.2857142857142857
+    ]
+   ],
+   "head": [
+    [
+     4451,
+     0.14,
+     -0.05
+    ],
+    [
+     4615,
+     0.03,
+     0.0
+    ],
+    [
+     4695,
+     0.1,
+     -0.02
+    ],
+    [
+     4897,
+     0.12,
+     0.0
+    ],
+    [
+     5167,
+     0.1,
+     0.0
+    ],
+    [
+     5297,
+     0.0,
+     -0.06
+    ]
+   ],
+   "blinks": [
+    4501,
+    4755,
+    4917
+   ],
+   "say": [
+    "23-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "pointOut",
+     "side": "L",
+     "at": 4735,
+     "hold": 36
+    },
+    {
+     "gesture": "shakeHead",
+     "side": "R",
+     "at": 4955
+    },
+    {
+     "gesture": "bow",
+     "side": "R",
+     "at": 4985,
+     "hold": 60
+    },
+    {
+     "gesture": "wave",
+     "side": "L",
+     "at": 5297,
+     "hold": 4
+    }
+   ]
+  },
+  "costica-scoala": {
+   "scene": "scoala",
+   "character": "costica",
+   "label": "Costică · școală",
+   "pos": [
+    1.15,
+    -1.575,
+    0.6
+   ],
+   "size": 1.18,
+   "look": -1,
+   "interior": true,
+   "visible": [
+    5449,
+    6243
+   ],
+   "stand": [
+    5449
+   ],
+   "breathe": [
+    [
+     5449,
+     6242,
+     0.42857142857142855
+    ]
+   ],
+   "say": [
+    "26-03.wav",
+    "27-02.wav"
+   ],
+   "head": [
+    [
+     5449,
+     0.0,
+     0.06
+    ],
+    [
+     5519,
+     0.05,
+     -0.08
+    ],
+    [
+     5693,
+     0.02,
+     0.1
+    ],
+    [
+     5855,
+     0.12,
+     0.04
+    ],
+    [
+     5889,
+     0.0,
+     0.12
+    ],
+    [
+     6051,
+     0.1,
+     0.06
+    ],
+    [
+     6141,
+     0.0,
+     0.1
+    ]
+   ],
+   "do": [
+    {
+     "gesture": "explain",
+     "side": "L",
+     "at": 5697,
+     "hold": 30
+    },
+    {
+     "gesture": "hungry",
+     "side": "R",
+     "at": 5855,
+     "hold": 30
+    },
+    {
+     "gesture": "raise",
+     "side": "L",
+     "at": 5891,
+     "hold": 16
+    },
+    {
+     "gesture": "hungry",
+     "side": "R",
+     "at": 6051,
+     "hold": 60
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 6161
+    }
+   ],
+   "blinks": [
+    5519,
+    5787,
+    5991,
+    6131
+   ]
+  },
+  "coleg-scoala": {
+   "scene": "scoala",
+   "character": "coleg",
+   "label": "Colegul · școală",
+   "pos": [
+    -1.35,
+    -1.525,
+    0.5
+   ],
+   "size": 1.18,
+   "look": 1,
+   "interior": true,
+   "visible": [
+    5449,
+    6243
+   ],
+   "props": [
+    {
+     "prop": "mamaliga",
+     "bone": "hand.R",
+     "at": [
+      0.0,
+      -0.16
+     ],
+     "z": 0.9,
+     "visible": [
+      5499,
+      6243
+     ]
+    }
+   ],
+   "stand": [
+    5449
+   ],
+   "breathe": [
+    [
+     5449,
+     6242,
+     0.2857142857142857
+    ]
+   ],
+   "say": [
+    "26-02.wav",
+    "27-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 5499,
+     "hold": 20
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 5559,
+     "hold": 18
+    },
+    {
+     "gesture": "offer",
+     "side": "R",
+     "at": 5621,
+     "hold": 30
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 5737,
+     "hold": 12
+    },
+    {
+     "gesture": "shakeHead",
+     "side": "R",
+     "at": 5771
+    }
+   ],
+   "blinks": [
+    5539,
+    5819,
+    6081
+   ]
+  },
+  "costica-amiaza": {
+   "scene": "ograda",
+   "character": "costica",
+   "label": "Costică · amiază",
+   "pos": [
+    2.4,
+    -1.27,
+    0.3
+   ],
+   "size": 1.16,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    6243,
+    6507
+   ],
+   "accessories": [
+    "cap"
+   ],
+   "shadow": "c08758",
+   "stand": [
+    6243
+   ],
+   "breathe": [
+    [
+     6243,
+     6506,
+     0.0
+    ]
+   ],
+   "move": [
+    [
+     6243,
+     3.6,
+     0.0
+    ],
+    [
+     6243,
+     3.6,
+     0.0
+    ],
+    [
+     6273,
+     0.0,
+     0.0
+    ],
+    [
+     6506,
+     0.0,
+     0.0
+    ]
+   ],
+   "steps": [
+    [
+     6243,
+     6273,
+     2.73,
+     0.42
+    ]
+   ],
+   "say": [
+    "29-01.wav",
+    "29-03.wav"
+   ],
+   "do": [
+    {
+     "gesture": "pointDown",
+     "side": "R",
+     "at": 6293,
+     "hold": 40
+    },
+    {
+     "gesture": "raise",
+     "side": "R",
+     "at": 6463,
+     "hold": 18
+    }
+   ],
+   "head": [
+    [
+     6253,
+     0.06,
+     0.04
+    ],
+    [
+     6343,
+     0.0,
+     0.1
+    ]
+   ],
+   "blinks": [
+    6323
+   ]
+  },
+  "mihai-amiaza": {
+   "scene": "ograda",
+   "character": "mihai",
+   "label": "Mihai · amiază",
+   "pos": [
+    4.3,
+    -0.942,
+    0.1
+   ],
+   "size": 1.12,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    6243,
+    6507
+   ],
+   "shadow": "c08758",
+   "props": [
+    {
+     "prop": "carte",
+     "bone": "chest",
+     "at": [
+      0.52,
+      0.78
+     ],
+     "z": 0.47
+    }
+   ],
+   "arms": [
+    {
+     "side": "L",
+     "keys": [
+      [
+       6243,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ],
+      [
+       6506,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ]
+     ],
+     "seated": true
+    }
+   ],
+   "hands": [
+    [
+     6243,
+     "L",
+     "grip"
+    ]
+   ],
+   "stand": [
+    6243
+   ],
+   "breathe": [
+    [
+     6243,
+     6506,
+     0.14285714285714285
+    ]
+   ],
+   "move": [
+    [
+     6243,
+     3.6,
+     0.0
+    ],
+    [
+     6251,
+     3.6,
+     0.0
+    ],
+    [
+     6287,
+     0.0,
+     0.0
+    ],
+    [
+     6506,
+     0.0,
+     0.0
+    ]
+   ],
+   "steps": [
+    [
+     6251,
+     6287,
+     3.0,
+     0.38
+    ]
+   ],
+   "say": [
+    "29-02.wav"
+   ],
+   "do": [
+    {
+     "gesture": "laugh",
+     "side": "R",
+     "at": 6413,
+     "hold": 24
+    }
+   ]
+  },
+  "tata-masa": {
+   "scene": "bucatarie",
+   "character": "tata",
+   "label": "Tata · masă",
+   "pos": [
+    -3.64,
+    -2.16,
+    1.54
+   ],
+   "size": 1.23,
+   "look": 1,
+   "interior": true,
+   "visible": [
+    6507,
+    8021
+   ],
+   "accessories": [
+    "beard"
+   ],
+   "atTable": true,
+   "stand": [
+    6507
+   ],
+   "breathe": [
+    [
+     6507,
+     8020,
+     0.8571428571428571
+    ]
+   ],
+   "say": [
+    "30-02.wav",
+    "31-02.wav",
+    "32-02.wav",
+    "34-01.wav",
+    "35-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 6785,
+     "hold": 30
+    },
+    {
+     "gesture": "cross",
+     "side": "R",
+     "at": 6849
+    },
+    {
+     "gesture": "eat",
+     "side": "L",
+     "at": 6905,
+     "hold": 14
+    },
+    {
+     "gesture": "think",
+     "side": "R",
+     "at": 7081,
+     "hold": 50
+    },
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 7177,
+     "hold": 30
+    },
+    {
+     "gesture": "offer",
+     "side": "R",
+     "at": 7633,
+     "hold": 40
+    },
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 7909,
+     "hold": 60
+    }
+   ],
+   "head": [
+    [
+     7373,
+     0.08,
+     0.04
+    ],
+    [
+     7427,
+     0.05,
+     0.03
+    ]
+   ],
+   "blinks": [
+    7613,
+    6547,
+    7207,
+    7611
+   ]
+  },
+  "mama-masa": {
+   "scene": "bucatarie",
+   "character": "mama",
+   "label": "Mama · masă",
+   "pos": [
+    -1.24,
+    -2.43,
+    1.49
+   ],
+   "size": 1.13,
+   "look": 1,
+   "interior": true,
+   "visible": [
+    6507,
+    8021
+   ],
+   "atTable": true,
+   "stand": [
+    6507
+   ],
+   "breathe": [
+    [
+     6507,
+     8020,
+     0.0
+    ]
+   ],
+   "say": [
+    "34-02.wav"
+   ],
+   "do": [
+    {
+     "gesture": "cross",
+     "side": "R",
+     "at": 6854
+    },
+    {
+     "gesture": "eat",
+     "side": "L",
+     "at": 6910,
+     "hold": 14
+    },
+    {
+     "gesture": "laugh",
+     "side": "R",
+     "at": 7799,
+     "hold": 20
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 7845
+    }
+   ],
+   "blinks": [
+    6577,
+    7253,
+    7891
+   ]
+  },
+  "mihai-masa": {
+   "scene": "bucatarie",
+   "character": "mihai",
+   "label": "Mihai · masă",
+   "pos": [
+    1.0,
+    -2.48,
+    1.35
+   ],
+   "size": 1.1,
+   "look": -1,
+   "interior": true,
+   "visible": [
+    6507,
+    8021
+   ],
+   "atTable": true,
+   "stand": [
+    6507
+   ],
+   "breathe": [
+    [
+     6507,
+     8020,
+     0.2857142857142857
+    ]
+   ],
+   "say": [
+    "33-02.wav"
+   ],
+   "do": [
+    {
+     "gesture": "cross",
+     "side": "R",
+     "at": 6859
+    },
+    {
+     "gesture": "eat",
+     "side": "L",
+     "at": 6915,
+     "hold": 14
+    },
+    {
+     "gesture": "raise",
+     "side": "R",
+     "at": 7545,
+     "hold": 16
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 7995
+    }
+   ],
+   "blinks": [
+    6597,
+    7463
+   ]
+  },
+  "costica-masa": {
+   "scene": "bucatarie",
+   "character": "costica",
+   "label": "Costică · masă",
+   "pos": [
+    3.23,
+    -2.49,
+    1.56
+   ],
+   "size": 1.09,
+   "look": -1,
+   "interior": true,
+   "visible": [
+    6507,
+    8021
+   ],
+   "atTable": true,
+   "stand": [
+    6507
+   ],
+   "breathe": [
+    [
+     6507,
+     8020,
+     0.42857142857142855
+    ]
+   ],
+   "say": [
+    "31-01.wav",
+    "32-01.wav",
+    "33-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "cross",
+     "side": "R",
+     "at": 6864
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 6920,
+     "hold": 14
+    },
+    {
+     "gesture": "explain",
+     "side": "L",
+     "at": 7275,
+     "hold": 40
+    },
+    {
+     "gesture": "reach",
+     "side": "R",
+     "at": 7487,
+     "hold": 14
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 7989
+    }
+   ],
+   "face": {
+    "eye_pose": [
+     [
+      6925,
+      2
+     ],
+     [
+      6945,
+      0
+     ]
+    ]
+   },
+   "head": [
+    [
+     6951,
+     0.0,
+     -0.08
+    ],
+    [
+     7079,
+     0.0,
+     -0.04
+    ],
+    [
+     7225,
+     0.06,
+     -0.04
+    ],
+    [
+     7367,
+     0.03,
+     -0.06
+    ],
+    [
+     7443,
+     0.14,
+     0.08
+    ],
+    [
+     7467,
+     0.02,
+     -0.06
+    ]
+   ],
+   "blinks": [
+    6617,
+    7641
+   ]
+  },
+  "tata-ionut": {
+   "scene": "casa-ionut",
+   "character": "tata",
+   "label": "Tata · la Ionuț",
+   "pos": [
+    2.05,
+    -1.521,
+    0.2
+   ],
+   "size": 0.86,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    8021,
+    9391
+   ],
+   "accessories": [
+    "beard"
+   ],
+   "shadow": "c8955d",
+   "stand": [
+    8021
+   ],
+   "breathe": [
+    [
+     8021,
+     9390,
+     0.14285714285714285
+    ]
+   ],
+   "say": [
+    "37-03.wav",
+    "38-02.wav",
+    "39-03.wav"
+   ],
+   "do": [
+    {
+     "gesture": "laugh",
+     "side": "R",
+     "at": 8493,
+     "hold": 20
+    },
+    {
+     "gesture": "offer",
+     "side": "L",
+     "at": 8533,
+     "hold": 40
+    },
+    {
+     "gesture": "pointDown",
+     "side": "L",
+     "at": 8777,
+     "hold": 30
+    },
+    {
+     "gesture": "nod",
+     "side": "R",
+     "at": 9013
+    },
+    {
+     "gesture": "explain",
+     "side": "L",
+     "at": 9053,
+     "hold": 60
+    }
+   ],
+   "head": [
+    [
+     8737,
+     0.04,
+     0.05
+    ],
+    [
+     8863,
+     0.0,
+     0.0
+    ]
+   ],
+   "blinks": [
+    8111,
+    8643
+   ]
+  },
+  "mihai-ionut": {
+   "scene": "casa-ionut",
+   "character": "mihai",
+   "label": "Mihai · la Ionuț",
+   "pos": [
+    3.0,
+    -1.986,
+    0.5
+   ],
+   "size": 0.82,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    8021,
+    9391
+   ],
+   "shadow": "c8955d",
+   "props": [
+    {
+     "prop": "ulcior",
+     "bone": "chest",
+     "at": [
+      0.3,
+      0.5
+     ],
+     "z": 0.5
+    }
+   ],
+   "arms": [
+    {
+     "side": "L",
+     "keys": [
+      [
+       8021,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ],
+      [
+       9390,
+       [
+        0.62,
+        0.42
+       ],
+       [
+        -0.96,
+        0.24
+       ]
+      ]
+     ],
+     "seated": true
+    }
+   ],
+   "hands": [
+    [
+     8021,
+     "L",
+     "grip"
+    ]
+   ],
+   "stand": [
+    8021
+   ],
+   "breathe": [
+    [
+     8021,
+     9390,
+     0.42857142857142855
+    ]
+   ],
+   "move": [
+    [
+     8021,
+     0.0,
+     0.0
+    ],
+    [
+     8201,
+     0.0,
+     0.0
+    ],
+    [
+     8281,
+     -1.75,
+     0.05
+    ],
+    [
+     9390,
+     -1.75,
+     0.05
+    ]
+   ],
+   "steps": [
+    [
+     8201,
+     8281,
+     5.33,
+     0.34
+    ]
+   ],
+   "blinks": [
+    8171,
+    8703
+   ]
+  },
+  "costica-ionut": {
+   "scene": "casa-ionut",
+   "character": "costica",
+   "label": "Costică · la Ionuț",
+   "pos": [
+    3.9,
+    -2.275,
+    0.7
+   ],
+   "size": 0.82,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    8021,
+    9391
+   ],
+   "accessories": [
+    "cap"
+   ],
+   "shadow": "c8955d",
+   "props": [
+    {
+     "prop": "traista",
+     "bone": "chest",
+     "at": [
+      -0.05,
+      -0.55
+     ],
+     "z": 0.62,
+     "visible": [
+      8021,
+      8613
+     ]
+    },
+    {
+     "prop": "bucata-paine",
+     "bone": "hand.R",
+     "at": [
+      0.0,
+      -0.14
+     ],
+     "z": 0.9,
+     "visible": [
+      8993,
+      9391
+     ]
+    }
+   ],
+   "stand": [
+    8021
+   ],
+   "breathe": [
+    [
+     8021,
+     9390,
+     0.8571428571428571
+    ]
+   ],
+   "move": [
+    [
+     8021,
+     0.0,
+     0.0
+    ],
+    [
+     8175,
+     0.0,
+     0.0
+    ],
+    [
+     8241,
+     -4.0,
+     0.1
+    ],
+    [
+     9390,
+     -4.0,
+     0.1
+    ]
+   ],
+   "steps": [
+    [
+     8175,
+     8241,
+     6.6,
+     0.45
+    ]
+   ],
+   "say": [
+    "36-02.wav",
+    "37-02.wav",
+    "39-02.wav"
+   ],
+   "do": [
+    {
+     "gesture": "wave",
+     "side": "L",
+     "at": 8245,
+     "hold": 8
+    },
+    {
+     "gesture": "raise",
+     "side": "R",
+     "at": 8403,
+     "hold": 50
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9179,
+     "hold": 12
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9239,
+     "hold": 12
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9299,
+     "hold": 12
+    }
+   ],
+   "head": [
+    [
+     8949,
+     0.0,
+     -0.08
+    ]
+   ],
+   "flip": [
+    [
+     8021,
+     1
+    ],
+    [
+     8949,
+     -1
+    ],
+    [
+     8993,
+     1
+    ]
+   ],
+   "blinks": [
+    8395,
+    9269
+   ]
+  },
+  "ionut-casa": {
+   "scene": "casa-ionut",
+   "character": "ionut",
+   "label": "Ionuț · acasă",
+   "pos": [
+    -1.45,
+    -1.958,
+    0.1
+   ],
+   "size": 0.8,
+   "look": 1,
+   "interior": false,
+   "visible": [
+    8211,
+    9391
+   ],
+   "shadow": "c8955d",
+   "props": [
+    {
+     "prop": "bucata-paine",
+     "bone": "hand.R",
+     "at": [
+      0.0,
+      -0.14
+     ],
+     "z": 0.9,
+     "visible": [
+      8879,
+      9391
+     ]
+    }
+   ],
+   "stand": [
+    8211
+   ],
+   "breathe": [
+    [
+     8211,
+     9390,
+     0.0
+    ]
+   ],
+   "move": [
+    [
+     8211,
+     -1.47,
+     1.3530399999999998
+    ],
+    [
+     8287,
+     -1.47,
+     1.3530399999999998
+    ],
+    [
+     8305,
+     0.0,
+     0.0
+    ],
+    [
+     9390,
+     0.0,
+     0.0
+    ]
+   ],
+   "scale": [
+    [
+     8211,
+     0.62
+    ],
+    [
+     8287,
+     0.62
+    ],
+    [
+     8305,
+     1.0
+    ],
+    [
+     9390,
+     1.0
+    ]
+   ],
+   "steps": [
+    [
+     8287,
+     8305,
+     1.2,
+     0.34
+    ]
+   ],
+   "say": [
+    "37-01.wav",
+    "39-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "surprised",
+     "side": "R",
+     "at": 8307,
+     "hold": 20
+    },
+    {
+     "gesture": "offer",
+     "side": "R",
+     "at": 8883,
+     "hold": 40
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9209,
+     "hold": 12
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9269,
+     "hold": 12
+    },
+    {
+     "gesture": "eat",
+     "side": "R",
+     "at": 9329,
+     "hold": 12
+    }
+   ],
+   "head": [
+    [
+     8323,
+     0.04,
+     0.06
+    ]
+   ],
+   "blinks": [
+    8355,
+    8935
+   ]
+  },
+  "mama-ionut-casa": {
+   "scene": "casa-ionut",
+   "character": "mama-ionut",
+   "label": "Mama lui Ionuț",
+   "pos": [
+    -2.75,
+    -1.398,
+    -0.1
+   ],
+   "size": 0.86,
+   "look": 1,
+   "interior": false,
+   "visible": [
+    8327,
+    9391
+   ],
+   "shadow": "c8955d",
+   "stand": [
+    8327
+   ],
+   "breathe": [
+    [
+     8327,
+     9390,
+     0.14285714285714285
+    ]
+   ],
+   "move": [
+    [
+     8327,
+     -0.16999999999999993,
+     1.0671159999999997
+    ],
+    [
+     8367,
+     -0.16999999999999993,
+     1.0671159999999997
+    ],
+    [
+     8457,
+     0.0,
+     0.0
+    ],
+    [
+     9390,
+     0.0,
+     0.0
+    ]
+   ],
+   "scale": [
+    [
+     8327,
+     0.62
+    ],
+    [
+     8367,
+     0.62
+    ],
+    [
+     8457,
+     1.0
+    ],
+    [
+     9390,
+     1.0
+    ]
+   ],
+   "steps": [
+    [
+     8367,
+     8457,
+     6.0,
+     0.34
+    ]
+   ],
+   "say": [
+    "38-01.wav"
+   ],
+   "do": [
+    {
+     "gesture": "pray",
+     "side": "R",
+     "at": 8625,
+     "hold": 70
+    }
+   ],
+   "blinks": [
+    8673,
+    9209
+   ]
+  },
+  "costica-seara": {
+   "scene": "ograda-seara",
+   "character": "costica",
+   "label": "Costică · seara",
+   "pos": [
+    1.1,
+    -1.25,
+    0.4
+   ],
+   "size": 1.16,
+   "look": -1,
+   "interior": false,
+   "visible": [
+    9391,
+    10731
+   ],
+   "accessories": [
+    "cap"
+   ],
+   "shadow": "b8694a",
+   "stand": [
+    9391
+   ],
+   "breathe": [
+    [
+     9391,
+     10730,
+     0.7142857142857143
+    ]
+   ],
+   "say": [
+    "41-02.wav",
+    "42-01.wav",
+    "42-02.wav"
+   ],
+   "head": [
+    [
+     9391,
+     0.0,
+     0.1
+    ],
+    [
+     9471,
+     0.1,
+     -0.04
+    ],
+    [
+     9547,
+     0.12,
+     0.0
+    ],
+    [
+     9935,
+     0.12,
+     -0.05
+    ],
+    [
+     9965,
+     0.15,
+     0.04
+    ],
+    [
+     10049,
+     0.0,
+     0.06
+    ],
+    [
+     10249,
+     0.0,
+     -0.06
+    ],
+    [
+     10429,
+     0.04,
+     0.1
+    ]
+   ],
+   "do": [
+    {
+     "gesture": "hungry",
+     "side": "R",
+     "at": 9587,
+     "hold": 40
+    },
+    {
+     "gesture": "explain",
+     "side": "R",
+     "at": 9697,
+     "hold": 50
+    },
+    {
+     "gesture": "shakeHead",
+     "side": "R",
+     "at": 9791
+    },
+    {
+     "gesture": "offer",
+     "side": "R",
+     "at": 9837,
+     "hold": 40
+    },
+    {
+     "gesture": "laugh",
+     "side": "R",
+     "at": 9977,
+     "hold": 34
+    },
+    {
+     "gesture": "cheer",
+     "side": "R",
+     "at": 10029,
+     "hold": 12
+    }
+   ],
+   "blinks": [
+    9441,
+    9637,
+    10073,
+    10169,
+    10349
    ]
   }
  },
@@ -9377,6 +12086,360 @@
      ]
     ]
    ]
+  },
+  "banca-scoala": {
+   "scene": "scoala",
+   "asset": "banca",
+   "pos": [
+    0.0,
+    -1.72,
+    2.5
+   ],
+   "scale": [
+    1.45,
+    1.45,
+    1
+   ]
+  },
+  "purcel-amiaza": {
+   "scene": "ograda",
+   "asset": "purcel",
+   "pos": [
+    -2.78,
+    -2.99,
+    -0.05
+   ],
+   "scale": [
+    1.17,
+    1.17,
+    1
+   ],
+   "visible": [
+    6243,
+    6507
+   ],
+   "parts": {
+    "head": {
+     "turn": [
+      [
+       6243,
+       -0.5
+      ],
+      [
+       6283,
+       -0.56
+      ],
+      [
+       6323,
+       -0.5
+      ],
+      [
+       6363,
+       -0.56
+      ],
+      [
+       6403,
+       -0.5
+      ],
+      [
+       6506,
+       -0.54
+      ]
+     ]
+    }
+   }
+  },
+  "troaca-amiaza": {
+   "scene": "ograda",
+   "asset": "troaca",
+   "pos": [
+    -1.54,
+    -2.62,
+    0.0
+   ],
+   "visible": [
+    6243,
+    6507
+   ]
+  },
+  "ciorba-tata": {
+   "scene": "bucatarie",
+   "asset": "ciorba",
+   "pos": [
+    -2.9,
+    -2.25,
+    3.8
+   ],
+   "visible": [
+    6507,
+    8021
+   ],
+   "scale": [
+    1.15,
+    1.15,
+    1
+   ]
+  },
+  "ciorba-copii": {
+   "scene": "bucatarie",
+   "asset": "ciorba",
+   "pos": [
+    2.25,
+    -2.25,
+    3.8
+   ],
+   "visible": [
+    6507,
+    8021
+   ],
+   "scale": [
+    1.15,
+    1.15,
+    1
+   ]
+  },
+  "anafora-masa": {
+   "scene": "bucatarie",
+   "asset": "anafora",
+   "pos": [
+    1.1,
+    -2.23,
+    3.8
+   ],
+   "visible": [
+    6507,
+    8021
+   ],
+   "scale": [
+    1.25,
+    1.25,
+    1
+   ]
+  },
+  "fum-cos": {
+   "scene": "casa-ionut",
+   "asset": "fum",
+   "pos": [
+    -4.78,
+    2.72,
+    0.05
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    1
+   ],
+   "visible": [
+    9169,
+    9391
+   ],
+   "ambient": {
+    "kind": "smoke",
+    "from": 9239
+   }
+  },
+  "troaca-seara": {
+   "scene": "ograda-seara",
+   "asset": "troaca",
+   "pos": [
+    -3.2,
+    -2.75,
+    0.0
+   ],
+   "visible": [
+    9391,
+    10731
+   ]
+  },
+  "purcel-seara": {
+   "scene": "ograda-seara",
+   "asset": "purcel",
+   "pos": [
+    -1.1,
+    -2.9,
+    0.05
+   ],
+   "scale": [
+    1.12,
+    1.12,
+    1
+   ],
+   "visible": [
+    9391,
+    10731
+   ],
+   "keys": [
+    [
+     9391,
+     [
+      -3.0,
+      -2.9,
+      0.05
+     ]
+    ],
+    [
+     9451,
+     [
+      -1.05,
+      -2.9,
+      0.05
+     ]
+    ],
+    [
+     9929,
+     [
+      -1.05,
+      -2.9,
+      0.05
+     ]
+    ],
+    [
+     9941,
+     [
+      -1.6,
+      -2.9,
+      0.05
+     ]
+    ],
+    [
+     9965,
+     [
+      -1.25,
+      -2.9,
+      0.05
+     ]
+    ],
+    [
+     10730,
+     [
+      -1.25,
+      -2.9,
+      0.05
+     ]
+    ]
+   ],
+   "parts": {
+    "head": {
+     "turn": [
+      [
+       9391,
+       0.0
+      ],
+      [
+       9451,
+       0.1
+      ],
+      [
+       9461,
+       -0.25
+      ],
+      [
+       9471,
+       0.05
+      ],
+      [
+       9481,
+       -0.22
+      ],
+      [
+       9491,
+       0.0
+      ],
+      [
+       9587,
+       0.12
+      ],
+      [
+       9765,
+       0.0
+      ],
+      [
+       9929,
+       0.0
+      ],
+      [
+       9937,
+       -0.4
+      ],
+      [
+       9955,
+       0.2
+      ],
+      [
+       9969,
+       0.0
+      ]
+     ]
+    }
+   }
+  },
+  "mar-seara": {
+   "scene": "ograda-seara",
+   "asset": "mar",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1
+   ],
+   "visible": [
+    9391,
+    10731
+   ],
+   "keys": [
+    [
+     9391,
+     [
+      -3.25,
+      -2.38,
+      1.2
+     ]
+    ],
+    [
+     9937,
+     [
+      -3.25,
+      -2.38,
+      1.2
+     ]
+    ],
+    [
+     9943,
+     [
+      -2.6,
+      -2.66,
+      1.2
+     ]
+    ],
+    [
+     9959,
+     [
+      -0.1,
+      -2.66,
+      1.2
+     ]
+    ],
+    [
+     9967,
+     [
+      0.05,
+      -2.66,
+      1.2
+     ]
+    ],
+    [
+     10730,
+     [
+      0.05,
+      -2.66,
+      1.2
+     ]
+    ]
+   ]
   }
  },
  "overlays": [
@@ -9434,6 +12497,84 @@
      -2.22,
      -0.49,
      0.99
+    ]
+   ]
+  },
+  {
+   "kind": "bubble",
+   "shot": 37,
+   "from": 6251,
+   "to": 6313,
+   "text": "Zzz…",
+   "keys": [
+    [
+     6251,
+     -3.3,
+     -0.27,
+     0.595
+    ],
+    [
+     6256,
+     -3.3,
+     -0.2,
+     0.8925
+    ],
+    [
+     6262,
+     -3.3,
+     -0.17,
+     0.85
+    ],
+    [
+     6312,
+     -3.3,
+     -0.15000000000000002,
+     0.85
+    ]
+   ]
+  },
+  {
+   "kind": "fade",
+   "from": 10551,
+   "to": 10731,
+   "keys": [
+    [
+     10551,
+     0.0
+    ],
+    [
+     10611,
+     1.0
+    ],
+    [
+     10731,
+     1.0
+    ]
+   ]
+  },
+  {
+   "kind": "title",
+   "shot": 64,
+   "from": 10703,
+   "to": 10731,
+   "at": [
+    0.0,
+    0.0
+   ],
+   "title": "Sfârșit",
+   "subtitle": "Micuțul Cleopa · Pâinea care poate să aștepte",
+   "pop": [
+    [
+     10703,
+     0.9
+    ],
+    [
+     10717,
+     0.62
+    ],
+    [
+     -1,
+     0.62
     ]
    ]
   }

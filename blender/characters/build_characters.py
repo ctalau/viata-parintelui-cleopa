@@ -1,4 +1,4 @@
-"""Personajele familiei ca GLB-uri reutilizabile (assets/characters/<id>.glb + <id>.json).
+"""Personajele seriei (familia și oamenii din sat) ca GLB-uri reutilizabile (assets/characters/<id>.glb + <id>.json).
 
 Fiecare GLB are rigul 2D al seriei în poza de repaus, fără nicio animație de episod: desenele
 plate sunt legate rigid de oase (cap, piept, picioare), mâneca e o plasă cu skin pe braț și
@@ -29,6 +29,9 @@ CAST = {
     "mama": {"design": "mother", "label": "Mama", "look": 1, "extras": ("scarf",)},
     "mihai": {"design": "brother_01", "label": "Mihai", "look": -1, "extras": ()},
     "tata": {"design": "father", "label": "Tata", "look": -1, "extras": ("beard",)},
+    "ionut": {"design": "ionut", "label": "Ionuț", "look": 1, "extras": ()},
+    "coleg": {"design": "coleg", "label": "Colegul", "look": -1, "extras": ()},
+    "mama-ionut": {"design": "mama_ionut", "label": "Mama lui Ionuț", "look": 1, "extras": ()},
 }
 # Culorile hainelor și ale pielii care se schimbă în interior (lumina caldă a bucătăriei).
 INTERIOR = {"shirt": "ffedcb", "shade": "dfb991", "skin": "f5b488", "skin_shadow": "e1946d"}

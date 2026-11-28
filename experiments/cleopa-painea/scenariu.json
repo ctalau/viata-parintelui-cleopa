@@ -9,7 +9,10 @@
     "costica": ["Zephyr", "Băiețel curios de poveste, cu o voce jucăușă și firească. Dicție limpede."],
     "mihai": ["Achird", "Frate mai mare binevoitor și vesel, voce tânără, ritm natural."],
     "mama": ["Aoede", "Mamă blândă, apropiată, cu un zâmbet în voce, ritm firesc."],
-    "tata": ["Puck", "Tată tânăr, cu voce caldă și fermă. Le vorbește copiilor blând și firesc, cu dicție clară."]
+    "tata": ["Puck", "Tată tânăr, cu voce caldă și fermă. Le vorbește copiilor blând și firesc, cu dicție clară."],
+    "ionut": ["Leda", "Băiețel sărac de vreo opt ani, timid și puțin trist, vorbește încet și sincer. Dicție clară."],
+    "coleg": ["Fenrir", "Băiețel de școală, vioi și pus pe glume, vorbește cu gura plină. Voce de copil."],
+    "mama_ionut": ["Vindemiatrix", "Femeie de la țară, obosită și emoționată, recunoscătoare, voce blândă."]
   },
   "chorus": {"cor": ["tata", "mama", "mihai", "costica"]},
   "beats": [
@@ -23,7 +26,7 @@
     {"page": 4, "id": "troaca", "lead": 0.32, "tail": 0.65, "lines": [
       ["povestitor", "În ogradă, purcelușul Grăsuțu mânca deja din troacă."],
       ["costica", "Grăsuțule, ce noroc ai!"]]},
-    {"page": 5, "id": "mihai", "lead": 0.30, "tail": 0.5, "lines": [
+    {"page": 5, "id": "mihai", "lead": 0.3, "tail": 0.5, "lines": [
       ["povestitor", "Din spatele șurii ieși Mihai, fratele mai mare. Avea o carte groasă sub braț."],
       ["mihai", "Hai, tata ne așteaptă!"]]},
     {"page": 6, "id": "cuptor", "lead": 0.32, "tail": 0.48, "lines": [
@@ -39,26 +42,107 @@
     {"page": 10, "id": "intai", "lead": 0.32, "tail": 2.05, "lines": [
       ["povestitor", "Mâna lui Costică îngheță în aer, chiar lângă pâine."],
       ["tata", "Întâi ne rugăm. Ziua începe cu Dumnezeu."]]},
-    {"page": 11, "id": "farfuria", "title": "Dar Grăsuțu a început-o…", "lead": 0.24, "tail": 0.28, "lines": [
+    {"page": 11, "id": "farfuria", "title": "Dar Grăsuțu a început-o…", "lead": 0.24, "tail": 0.28, "delivery": {"1": "Vorbește încet, ca atunci când îi spui un secret fratelui de lângă tine."}, "lines": [
       ["costica", "Dar Grăsuțu a început-o cu farfuria…"],
-      ["tata", "Ce-ai zis, Costică?"]],
-      "delivery": {"1": "Vorbește încet, ca atunci când îi spui un secret fratelui de lângă tine."}},
-    {"page": 12, "id": "grasutu", "title": "Grăsuțu e fericit", "lead": 0.2, "tail": 0.36, "lines": [
-      ["costica", "Că… Grăsuțu mănâncă de dimineață. Și el e foarte fericit."]],
-      "delivery": {"1": "Începe puțin ezitant, apoi își apără ideea cu inocență."}},
-    {"page": 13, "id": "porcul-si-omul", "title": "Porcul și omul", "lead": 0.5, "tail": 1.0, "lines": [
-      ["tata", "Apoi tu nu ești porc să mănânci de dimineață, băiete. Porcul mănâncă și se uită în jos, la troacă. Omul se roagă și se uită în sus, la Dumnezeu."]],
-      "delivery": {"1": "Glas cald, așezat, cu un zâmbet discret. Vorbește ca unui copil."}},
-    {"page": 14, "id": "un-ceas", "title": "Un ceas întreg?!", "lead": 0.16, "tail": 0.29, "lines": [
+      ["tata", "Ce-ai zis, Costică?"]]},
+    {"page": 12, "id": "grasutu", "title": "Grăsuțu e fericit", "lead": 0.2, "tail": 0.36, "delivery": {"1": "Începe puțin ezitant, apoi își apără ideea cu inocență."}, "lines": [
+      ["costica", "Că… Grăsuțu mănâncă de dimineață. Și el e foarte fericit."]]},
+    {"page": 13, "id": "porcul-si-omul", "title": "Porcul și omul", "lead": 0.5, "tail": 1.0, "delivery": {"1": "Glas cald, așezat, cu un zâmbet discret. Vorbește ca unui copil."}, "lines": [
+      ["tata", "Apoi tu nu ești porc să mănânci de dimineață, băiete. Porcul mănâncă și se uită în jos, la troacă. Omul se roagă și se uită în sus, la Dumnezeu."]]},
+    {"page": 14, "id": "un-ceas", "title": "Un ceas întreg?!", "lead": 0.16, "tail": 0.29, "delivery": {"3": "Miră-te sincer, cu o inflexiune scurtă și amuzată."}, "lines": [
       ["costica", "Bine, tată… dar cât ne rugăm?"],
       ["tata", "Un ceas."],
-      ["costica", "Un ceas întreg?!"]],
-      "delivery": {"3": "Miră-te sincer, cu o inflexiune scurtă și amuzată."}},
-    {"page": 15, "id": "amin", "title": "Și burta zice Amin", "lead": 0.98, "tail": 1.25, "lines": [
-      ["tata", "Vezi? Și burta ta zice „Amin”."]],
-      "delivery": {"1": "Spune replica cu umor blând, accentuând ușor cuvântul Amin."}},
+      ["costica", "Un ceas întreg?!"]]},
+    {"page": 15, "id": "amin", "title": "Și burta zice Amin", "lead": 0.98, "tail": 1.25, "delivery": {"1": "Spune replica cu umor blând, accentuând ușor cuvântul Amin."}, "lines": [
+      ["tata", "Vezi? Și burta ta zice „Amin”."]]},
     {"page": 16, "id": "la-icoane", "title": "La icoane", "lead": 0.48, "tail": 1.8, "lines": [
       ["povestitor", "Și așa, în fiecare dimineață, familia lui Costică stătea înaintea icoanelor. Tata citea rugăciunile cu glas gros, mama șoptea, iar copiii se străduiau să nu se uite la pâine."],
-      ["cor", "Pâinea noastră cea de toate zilele dă-ne-o nouă astăzi."]]}
+      ["cor", "Pâinea noastră cea de toate zilele dă-ne-o nouă astăzi."]]},
+    {"page": 17, "id": "drum", "title": "Drumul spre școală", "lead": 0.5, "tail": 0.3, "lines": [
+      ["povestitor", "Apoi Costică și Mihai porniră spre școală, pe drumul dintre garduri."],
+      ["costica", "Mihai, tu nu ești flămând?"],
+      ["mihai", "Ba sunt."]]},
+    {"page": 18, "id": "plangi", "title": "De ce nu te plângi?", "lead": 0.2, "tail": 0.4, "delivery": {"3": "Gânditor, apoi convins, cu umor."}, "lines": [
+      ["costica", "Și de ce nu te plângi?"],
+      ["mihai", "Pentru că dacă mă plâng, tot flămând rămân. Doar că și supărat."],
+      ["costica", "Hm. Asta are sens."]]},
+    {"page": 19, "id": "psaltire", "title": "Psaltirea lui Mihai", "lead": 0.2, "tail": 0.4, "delivery": {"2": "Uimit de-a binelea, cu ochii mari."}, "lines": [
+      ["mihai", "Și știi ce mai fac eu? Acasă nu mănânc până nu citesc din Psaltire."],
+      ["costica", "Toată Psaltirea?!"],
+      ["mihai", "Cât mi-am pus în gând pentru ziua aceea."]]},
+    {"page": 20, "id": "sfant-mic", "title": "Un sfânt mic", "lead": 0.2, "tail": 0.4, "delivery": {"2": "Râde ușor, cald."}, "lines": [
+      ["costica", "Mihai, tu ești un fel de… sfânt mic."],
+      ["mihai", "Nu. Sunt doar un frate mai mare care a învățat că burta ascultă dacă îi vorbești frumos."]]},
+    {"page": 21, "id": "te-rog", "title": "Te rog frumos, burtică", "lead": 0.2, "tail": 0.6, "delivery": {"1": "Vorbește serios și politicos cu burtica lui, ca unui prieten.", "2": "Nesigur și amuzant."}, "sfx": [["burta", 1, 4, 0.45]], "lines": [
+      ["costica", "Auzi, burtică? Te rog frumos să aștepți până la amiază."],
+      ["costica", "A zis da. Cred."]]},
+    {"page": 22, "id": "fantana", "title": "Ionuț la fântână", "lead": 0.4, "tail": 0.3, "delivery": {"2": "Vesel, prietenos."}, "lines": [
+      ["povestitor", "Lângă fântână stătea Ionuț, un băiat din capătul satului, cu opincile rupte."],
+      ["costica", "Bună dimineața, Ionuț! Nu vii la școală?"]]},
+    {"page": 23, "id": "nimic", "title": "Nici foc, nici pâine", "lead": 0.2, "tail": 0.5, "delivery": {"1": "Trist, cu o mică pauză înainte de ultimul cuvânt.", "2": "Încet, îngrijorat."}, "lines": [
+      ["ionut", "Nu pot. Trebuie să caut lemne pentru mama. N-avem nici foc, nici… nimic."],
+      ["costica", "Nici pâine?"]]},
+    {"page": 24, "id": "spunem", "title": "Spunem la tata", "lead": 0.3, "tail": 0.4, "delivery": {"2": "Încet, hotărât."}, "gap": 0.5, "lines": [
+      ["povestitor", "Ionuț dădu din cap că nu. Costică se uită la Mihai. Mihai se uită la Costică."],
+      ["mihai", "Spunem la tata când ajungem acasă."]]},
+    {"page": 25, "id": "gandul", "title": "Gândul la Ionuț", "lead": 0.3, "tail": 0.5, "sfx": [["burta", 1, -40, 0.3]], "lines": [
+      ["povestitor", "Costică plecă mai departe, dar gândul la Ionuț a mers cu el tot drumul. Și, ciudat lucru, burtica lui parcă ghiorăia mai încet."]]},
+    {"page": 26, "id": "scoala", "title": "La școală", "lead": 0.4, "tail": 0.3, "lines": [
+      ["povestitor", "La școală, în pauză, un coleg scoase din traistă o bucată de mămăligă cu brânză."],
+      ["coleg", "Costică, tu n-ai adus nimic de mâncare?"],
+      ["costica", "Nu. La noi se mănâncă la amiază."]]},
+    {"page": 27, "id": "n-am-murit", "title": "N-am murit!", "lead": 0.2, "tail": 0.5, "delivery": {"2": "La sfârșit mirat și bucuros de descoperire."}, "lines": [
+      ["coleg", "Pfff! Eu n-aș rezista."],
+      ["costica", "Și eu credeam că nu rezist. Dar uite că n-am murit. Chiar n-am murit!"]]},
+    {"page": 28, "id": "asculta", "title": "Burtica ascultă", "lead": 0.3, "tail": 0.5, "lines": [
+      ["povestitor", "Tata avusese dreptate: n-a murit nimeni. Iar Costică descoperise ceva nou: că poate să-i spună burticii „așteaptă”, și burtica ascultă."]]},
+    {"page": 29, "id": "amiaza", "title": "Acasă, la amiază", "lead": 0.4, "tail": 0.4, "delivery": {"1": "Gâfâind ușor după alergare, mândru.", "3": "Triumfător, vesel."}, "lines": [
+      ["costica", "Uite-l! A mâncat de dimineață și acum doarme. Eu am învățat să scriu litera B."],
+      ["mihai", "Deci tu ai câștigat."],
+      ["costica", "Clar am câștigat!"]]},
+    {"page": 30, "id": "anafora", "title": "Întâi anafora", "lead": 0.4, "tail": 0.4, "delivery": {"2": "Blând, solemn, în șoaptă."}, "lines": [
+      ["povestitor", "În casă, mama pusese masa: ciorbă aburindă, pâine și brânză. În mijloc, pe un șervețel alb, stătea anafora."],
+      ["tata", "Întâi anafora, copii. Cu evlavie."]]},
+    {"page": 31, "id": "alt-gust", "title": "Alt gust", "lead": 4.4, "tail": 0.6, "delivery": {"2": "Cald, cu un zâmbet."}, "lines": [
+      ["costica", "Tată… de ce anafora e mai bună decât toată pâinea de dimineață?"],
+      ["tata", "Pentru că ai așteptat-o, băiete. Ce aștepți cu răbdare are alt gust."]]},
+    {"page": 32, "id": "ionut-acasa", "title": "Costică își amintește", "lead": 0.5, "tail": 0.6, "delivery": {"1": "Serios, îngrijorat.", "2": "Liniștit, cu greutate, întrebând cu adevărat."}, "lines": [
+      ["costica", "Tată, azi l-am văzut pe Ionuț la fântână. Zice că n-au nici foc, nici pâine."],
+      ["tata", "Și tu ce zici că ar trebui să facem?"]]},
+    {"page": 33, "id": "painea-mea", "title": "Pâinea mea", "lead": 1.0, "tail": 0.5, "delivery": {"1": "Înghite în sec, apoi spune hotărât.", "2": "Imediat, sincer."}, "lines": [
+      ["costica", "Eu zic… să-i duc pâinea mea."],
+      ["mihai", "Și pe a mea."]]},
+    {"page": 34, "id": "traista-plina", "title": "Traista plină", "lead": 0.5, "tail": 0.4, "delivery": {"1": "Mișcat, cu glasul puțin umezit de emoție, dar ferm.", "2": "Zâmbind, cu duioșie."}, "lines": [
+      ["tata", "Mamă, pune într-o traistă o pâine întreagă, brânză și un ulcior de lapte. Și să încarce Vasile căruța cu lemne."],
+      ["mama", "Știam eu că așa o să zici."]]},
+    {"page": 35, "id": "darul", "title": "Voi să-i duceți darul", "lead": 0.3, "tail": 0.5, "delivery": {"1": "Cald și ferm."}, "lines": [
+      ["tata", "Mâncați acum, copii. Pe urmă mergeți cu mine. Voi i-ați văzut nevoia, voi să-i duceți darul."]]},
+    {"page": 36, "id": "casa-ionut", "title": "La casa lui Ionuț", "lead": 1.2, "tail": 0.3, "delivery": {"2": "Strigă entuziasmat, alergând."}, "lines": [
+      ["povestitor", "După masă, căruța cu lemne se opri la căsuța strâmbă a lui Ionuț."],
+      ["costica", "Ionuț! Ionuț! Am adus pâine! Și lapte! Și lemne de-un munte!"]]},
+    {"page": 37, "id": "pentru-noi", "title": "Pentru noi?", "lead": 0.3, "tail": 0.4, "delivery": {"1": "Neîncrezător, cu voce mică.", "3": "Râde cu poftă, apoi blând."}, "lines": [
+      ["ionut", "Pentru noi?"],
+      ["costica", "Pentru voi! Dar să știi o regulă de la tata: întâi vă rugați, apoi mâncați!"],
+      ["tata", "Ei, lasă, Costică. Azi pot să mănânce și înainte. Întâi să se încălzească."]]},
+    {"page": 38, "id": "rasplata", "title": "Ei au văzut", "lead": 0.3, "tail": 0.5, "delivery": {"1": "Emoționată, aproape în lacrimi.", "2": "Modest, cald."}, "lines": [
+      ["mama_ionut", "Bade Alexandre, Dumnezeu să vă răsplătească…"],
+      ["tata", "Nu mie, femeie. Băieților ăstora. Ei au văzut, eu doar am cărat."]]},
+    {"page": 39, "id": "impartita", "title": "Pâine împărțită", "lead": 1.3, "tail": 0.6, "delivery": {"1": "Generos, timid.", "3": "Cald, încet, cu ochii zâmbind."}, "lines": [
+      ["ionut", "Mănâncă și tu cu mine."],
+      ["costica", "Tată, e voie?"],
+      ["tata", "E amiază, băiete. Și e pâine împărțită. Asta-i cea mai binecuvântată pâine din lume."]]},
+    {"page": 40, "id": "fum", "title": "Fir de fum", "lead": 0.4, "tail": 0.8, "lines": [
+      ["povestitor", "Cei doi băieți mâncară împreună, pe prag. Iar din coșul căsuței începu să iasă un fir subțire de fum."]]},
+    {"page": 41, "id": "seara", "title": "Seara, în ogradă", "lead": 0.6, "tail": 0.4, "delivery": {"2": "Visător, mulțumit, cald."}, "sfx": [["grohait", 0, 6, 0.48]], "lines": [
+      ["povestitor", "Seara, Costică stătea lângă gardul ogrăzii, iar Grăsuțu veni să-l împingă cu râtul."],
+      ["costica", "Știi, Grăsuțule, azi am fost mai flămând ca tine. Dar m-am săturat de două ori: o dată de pâine și o dată de bucurie."]]},
+    {"page": 42, "id": "marul", "title": "Mărul lui Grăsuțu", "lead": 0.5, "tail": 0.6, "delivery": {"1": "Explică răbdător, ca unui frate mai mic.", "2": "Râzând, încântat."}, "sfx": [["grohait", 1, 6, 0.48], ["grohait", 1, 26, 0.4]], "gap": 2.4, "lines": [
+      ["costica", "Nu, bucuria nu se mănâncă din troacă. Trebuie să dai ceva ca s-o primești."],
+      ["costica", "Bravo! Ai înțeles!"]]},
+    {"page": 43, "id": "final", "title": "Altă poveste", "lead": 0.4, "tail": 1.0, "delivery": {"2": "Rar, cald, cu o pauză misterioasă înainte de final."}, "lines": [
+      ["povestitor", "Și așa a învățat micuțul Costică că pâinea poate să aștepte. Rugăciunea însă nu așteaptă. Și nici omul care n-are ce mânca."],
+      ["povestitor", "Iar băiețelul acesta avea să ajungă într-o zi un mare părinte, la care oamenii veneau din toată țara. Dar asta… e altă poveste."]]},
+    {"page": 44, "id": "cina", "title": "E voie la cină?", "lead": 1.3, "tail": 1.4, "delivery": {"1": "Strigă din depărtare, nerăbdător și vesel."}, "sfx": [["burta", 0, 6, 0.59]], "lines": [
+      ["costica", "Mamă! E voie la cină?"]]}
   ]
 }
