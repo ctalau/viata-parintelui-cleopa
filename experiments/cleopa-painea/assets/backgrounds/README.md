@@ -7,6 +7,14 @@ Cadrul 2, „Ograda în zori”, este referința pentru decorurile ilustrate ale
 - Păstrează aspectul 2D de carte ilustrată. În prim-plan, folosește contururi brune și tușe vizibile în fibra lemnului, în șindrila acoperișului, pe pământ și în frunziș. În depărtare, simplifică formele și domolește contrastul pentru a lăsa lumina și dealurile să dea adâncime cadrului.
 - Desenează personajele cu siluete clare, contururi brune mai fine, pete de culoare curate și umbre discrete. În cadrul 2, accentele luminoase de pe penele cocoșului și spinarea purcelușului urmează lumina răsăritului. Umbra scurtă de la sol leagă purcelușul și troaca de pământ. Detaliul mai bogat al decorului lasă ochii, ciocul și râtul ușor de citit în mișcare.
 
+## Saturația: regula seriei
+
+Decorurile au culori saturate, ca să fie atrăgătoare pentru copii: cer albastru limpede, verde crud și luminos, flori roz și albe, lumină aurie. Pământul, lemnul și paiele rămân calde fără să devină portocalii, iar zidurile albe și cerul palid de lângă soare rămân neutre.
+
+- `npm run check:decor` măsoară saturația medie HSV a fiecărei picturi și cere cel puțin **0,68**. Ilustrația de referință a cadrului 2 și pânza albă a mesei sunt scutite.
+- `python3 tools/decor_saturation.py --fix <pictură>` aduce o pictură la 0,72 cu o vibranță pe nuanțe: verdele, albastrul și florile cresc mult, ocrul puțin, iar pixelii aproape neutri deloc. După corecție, reconstruiește decorurile (`blender/sets/build_sets.py`).
+- O pictură spălăcită, care nu ajunge la prag fără halouri sau ziduri colorate, se repictează. Cere în prompt explicit culori „highly saturated, vivid” și dă ca referință decorurile deja corectate.
+
 ## Paleta cadrului 2
 
 Mostrele provin din cadrul 291 al cronologiei Blender, în jurul secundei 12,1 din episod. Folosește-le ca repere de lumină și contrast și adaptează nuanțele la ora zilei și la interiorul sau exteriorul scenei. [Vezi cadrul în atelier](https://viata-parintelui-cleopa-seven.vercel.app/#cadru-2).

@@ -127,6 +127,8 @@ def build_set(id_):
             obj["part"] = "icon2"
         meta["parts"]["icon2"] = "a doua icoană, vizibilă la rugăciune"
         meta.update(width=18.8, label="Bucătăria în zori")
+        meta["table"] = {"edge": -2.37, "front": 3.22,
+                         "note": "muchia din spate a blatului (y) și fața ștergarului (z), în coordonatele decorului: mâinile de pe masă trec în fața ei"}
     objects = [obj for obj in coll.all_objects]
     export(SETS/f"{id_}.glb", objects)
     write(SETS/f"{id_}.json", meta)
