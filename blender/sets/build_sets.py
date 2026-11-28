@@ -257,6 +257,12 @@ def build_prop(id_):
             a.shape(f"M {x-.045} {y-.03} L {x+.045} {y-.03} L {x+.04} {y+.035} L {x-.04} {y+.035} Z", "f2d29a", "8a5a32", .012)
         a.finish()
         meta.update(label="Bolțul cu anaforă")
+    elif id_ == "anafora-bucatica":
+        a = Art("Bucățică de anaforă", coll, (0, 0), (1, 1))
+        a.shape("M -.06 -.045 L .06 -.045 L .055 .05 L -.055 .05 Z", "f2d29a", "8a5a32", .014)
+        a.line("M -.035 .02 L .03 .022", "fbe7bd", .012)
+        a.finish()
+        meta.update(label="O bucățică de anaforă (în palmă)")
     elif id_ == "bucata-paine":
         a = Art("Bucată de pâine", coll, (0, 0), (1, 1))
         a.shape("M -.16 -.06 Q -.20 .08 -.08 .14 Q .06 .18 .15 .10 Q .21 .00 .14 -.08 L .02 -.02 L -.04 -.10 Z", "d99a4e", "7e4a2c", .022)
@@ -311,7 +317,7 @@ def build_prop(id_):
 
 SET_IDS = ["sat", "ograda", "ograda-zori", "dormitor", "bucatarie", *PAINTED]
 PROP_IDS = ["paine", "abur", "carte", "carte-deschisa", "randunica", "aroma", "purcel", "cocos", "troaca",
-            "traista", "ulcior", "ciorba", "anafora", "bucata-paine", "mamaliga", "mar", "fum", "banca"]
+            "traista", "ulcior", "ciorba", "anafora", "anafora-bucatica", "bucata-paine", "mamaliga", "mar", "fum", "banca"]
 
 
 if __name__ == "__main__":

@@ -43,7 +43,7 @@ nu e nevoie de Blender și nici de un script per episod.
 | `scene`, `character`, `pos`, `size`, `look`, `interior` | decorul, personajul (`assets/characters/<id>`), poziția (tălpile/șoldul și adâncimea), mărimea, direcția privirii (1 dreapta, −1 stânga), paleta de interior |
 | `visible` | [de la, până la) cadre |
 | `accessories`, `accessories_at` | variante permanente (`beard`, `cap`) și pe intervale (`["scarf", 2593, 2616]`) |
-| `props` | recuzită ținută: `[{ "prop": "carte", "bone": "chest", "at": [x, y], "z": 0.47, "visible"?: [de la, până la) }]`; `bone` poate fi și `hand.R` / `hand.L` |
+| `props` | recuzită ținută: `[{ "prop": "carte", "bone": "chest", "at": [x, y], "z": 0.47, "visible"?: [de la, până la) }]`; `bone` poate fi și `hand.R` / `hand.L` (urmează osul) sau `palm.R` / `palm.L` (obiectul stă drept la mijlocul palmei desenate, și când mâna se deschide spre cameră) |
 | `do` | gesturi din bibliotecă: `{ "gesture", "side", "at", "hold", "palm"? }` (vezi `docs/ENGINE.md`) |
 | `arms` | poze-cheie ale brațului: `{ "side", "keys": [[cadru, [x, y], [dx, dy], z?, cot?]], "palm"?, "palmKeys"?, "limit"? }` (încheietura și direcția degetelor, în spațiul rigului). Opțional, `z` fixează adâncimea încheieturii și `cot` este un vector 3D din umăr care orientează planul îndoirii. `palmKeys` interpolează normala palmei între perechi `[cadru, [nx, ny, nz]]` |
 | `arms[].strokes` | Forma scurtă `[primaPoză, ultimaPoză]` folosește întregul interval pentru deplasare. Forma `[primaPoză, ultimaPoză, plecare, sosire]` leagă pozele într-o singură mișcare. Încheietura urmează arcul proiectat cu viteza maximă la 40% din timpul de deplasare. Capetele traseului se țin până la plecare și după sosire. |

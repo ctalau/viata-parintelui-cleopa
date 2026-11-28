@@ -103,7 +103,7 @@
     {"page": 30, "id": "anafora", "title": "Întâi anafora", "lead": 0.4, "tail": 0.4, "delivery": {"2": "Blând, solemn, în șoaptă."}, "lines": [
       ["povestitor", "În casă, mama pusese masa: ciorbă aburindă, pâine și brânză. În mijloc, pe un șervețel alb, stătea anafora."],
       ["tata", "Întâi anafora, copii. Cu evlavie."]]},
-    {"page": 31, "id": "alt-gust", "title": "Alt gust", "lead": 4.4, "tail": 0.6, "delivery": {"2": "Cald, cu un zâmbet."}, "lines": [
+    {"page": 31, "id": "alt-gust", "title": "Alt gust", "lead": 7.4, "tail": 0.6, "delivery": {"2": "Cald, cu un zâmbet."}, "lines": [
       ["costica", "Tată… de ce anafora e mai bună decât toată pâinea de dimineață?"],
       ["tata", "Pentru că ai așteptat-o, băiete. Ce aștepți cu răbdare are alt gust."]]},
     {"page": 32, "id": "ionut-acasa", "title": "Costică își amintește", "lead": 0.5, "tail": 0.6, "delivery": {"1": "Serios, îngrijorat.", "2": "Liniștit, cu greutate, întrebând cu adevărat."}, "lines": [

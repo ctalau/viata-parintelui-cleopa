@@ -66,7 +66,7 @@ Gesturile care pornesc din repaus preiau poziția ținută de braț la sfârșit
 | `eat` | duce la gură (anafora, o bucată de pâine ținută în mână) |
 | `pointOut` | arată în depărtare, cu brațul întins în lateral |
 | `cheer` | bucuria: ambele brațe sus |
-| `cross` | semnul crucii (AGENTS.md): frunte, piept, umărul drept, umărul stâng; trei degete împreunate |
+| `cross` | semnul crucii (AGENTS.md): frunte (sus, sub păr), piept, umărul drept, umărul stâng, fiecare atingere ținută 8 cadre; trei degete împreunate (102 cadre) |
 | `pray` | mâinile împreunate la piept, capul plecat |
 | `nod`, `bow`, `shakeHead`, `laugh` | capul (și fața, la râs) |
 
